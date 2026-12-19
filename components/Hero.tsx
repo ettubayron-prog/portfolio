@@ -15,7 +15,11 @@ export default function Hero() {
         {site.stats.map((s) => (
           <li key={s.label} className="flex items-baseline gap-3 sm:block">
             <span className="block w-28 shrink-0 font-serif sm:w-auto text-3xl font-semibold text-navy">{s.value}</span>
-            <span className="text-sm text-navy/80">{s.label}</span>
+            {"href" in s ? (
+              <a href={s.href} className="text-sm text-navy/80 underline underline-offset-4">{s.label}</a>
+            ) : (
+              <span className="text-sm text-navy/80">{s.label}</span>
+            )}
           </li>
         ))}
       </ul>

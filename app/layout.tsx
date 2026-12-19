@@ -1,6 +1,7 @@
 import type { Metadata } from "next";
 import { Geist, Newsreader } from "next/font/google";
 import { Analytics } from "@vercel/analytics/next";
+import { site } from "@/lib/site";
 import "./globals.css";
 
 const geistSans = Geist({
@@ -15,10 +16,10 @@ const newsreader = Newsreader({
 
 export const metadata: Metadata = {
   title: "Bayron Cruz",
-  description: "CIS student at BMCC (CUNY). I build tools for money and school.",
+  description: site.tagline,
   openGraph: {
     title: "Bayron Cruz",
-    description: "CIS student at BMCC (CUNY). I build tools for money and school.",
+    description: site.tagline,
     type: "website",
   },
 };

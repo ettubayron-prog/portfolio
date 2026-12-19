@@ -6,7 +6,7 @@ const schools = [
   },
   {
     name: "University at Albany (dual enrollment)",
-    detail: "AHIS 101 U.S. History, college credit, 2025–2026",
+    detail: "AHIS 100 American Political and Social History I, college credit, completed January 2025",
   },
   {
     name: "Academy of Innovative Technology High School",

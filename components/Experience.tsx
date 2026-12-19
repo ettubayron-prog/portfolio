@@ -17,7 +17,6 @@ const jobs = [
     role: "Teacher Assistant, English as a New Language (volunteer)",
     dates: "Sept 2025–June 2026",
     lines: [
-      "Asked my former ENL teacher if I could assist in her class.",
       "Helped about 20 English learners, 8 of whom came to me for help throughout every class.",
       "Helped students write their essays, then graded them with written feedback for the teacher to review; she kept my grade over 95% of the time.",
     ],
@@ -38,7 +37,7 @@ const jobs = [
 const honors = [
   "Ryan T. Herich Scholarship ($5,000)",
   "AP U.S. Government Academic Achievement Award",
-  "NYC Public Schools Certificate of Recognition",
+  "Cooperation in Government Certificate of Recognition, NYC Public Schools (2026)",
 ];
 
 export default function Experience() {

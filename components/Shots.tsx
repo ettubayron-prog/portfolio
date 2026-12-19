@@ -2,13 +2,9 @@
 
 import { useRef, useState } from "react";
 
-const shots = [
-  { src: "/shots/home.webp", alt: "Money Coach home screen showing safe to spend and budgets" },
-  { src: "/shots/credit-goals.webp", alt: "Money Coach credit goals screen" },
-  { src: "/shots/import.webp", alt: "Money Coach import screen with a statement preview" },
-];
+export type Shot = { src: string; alt: string; width: number; height: number };
 
-export default function Shots() {
+export default function Shots({ shots, caption }: { shots: Shot[]; caption?: string }) {
   const dialog = useRef<HTMLDialogElement>(null);
   const [open, setOpen] = useState(shots[0]);
 
@@ -27,9 +23,9 @@ export default function Shots() {
                 }}
                 className="block w-full cursor-zoom-in"
               >
-                <img src={s.src} alt={s.alt} width={750} height={1624} loading="lazy" className="h-auto w-full rounded-md border border-navy/10" />
+                <img src={s.src} alt={s.alt} width={s.width} height={s.height} loading="lazy" className="h-auto w-full rounded-md border border-navy/10" />
               </button>
-              <figcaption className="mt-1 text-xs text-navy/70">demo data</figcaption>
+              {caption && <figcaption className="mt-1 text-xs text-navy/80">{caption}</figcaption>}
             </figure>
           </li>
         ))}
