@@ -21,7 +21,7 @@
 
 ## Review Focus
 - Resume/photo file missing at build time: build must fail, not ship a broken link.
-- `LINKEDIN_URL` or `{{APP}}` text still in the exported HTML: check script fails.
+- `LINKEDIN_URL` or `{{` text still in the exported HTML: check script fails.
 - Screenshot without "demo data" label or alt text.
 - Phone-like pattern or home location string in `out/`.
 - 320px-wide screen: hero buttons and cards do not overflow.
@@ -32,7 +32,7 @@
 **Files:** Create project in `~/Projects/portfolio` (existing git repo), `lib/site.ts`, `scripts/check.mjs`
 **Interfaces:** Produces `site` object: `{ name, tagline, email, github, repoUrl, linkedin, resume: "/Bayron_Cruz_Resume.pdf", photo: "/photo.jpg", about: string, appName: string }`.
 - [ ] **Step 1:** Scaffold Next.js + Tailwind + TypeScript in place (keep `docs/`), set static export, `images.unoptimized: true`. Add `@vercel/analytics`.
-- [ ] **Step 2:** Write `lib/site.ts` with the values above. `appName` is `"{{APP}}"` until Bayron names the app; About interpolates it.
+- [ ] **Step 2:** Write `lib/site.ts` with the values above. `appName` is `"Duolingo"`; About interpolates it.
 - [ ] **Step 3:** Write `scripts/check.mjs`: after `npm run build`, fail if `out/` is missing `photo.jpg` or `Bayron_Cruz_Resume.pdf`, or `out/index.html` contains `LINKEDIN_URL`, `{{`, `Coming soon`, or matches `/\(?\d{3}\)?[-. ]\d{3}[-. ]\d{4}/`. Add `"check": "next build && node scripts/check.mjs"`.
 - [ ] **Step 4:** Run `npm run check`. Expected: FAIL on the placeholders (proves the check works).
 - [ ] **Step 5:** Commit `chore: scaffold Next.js static export and content constants`.
@@ -53,7 +53,7 @@
 - [ ] **Step 3:** Set explicit width/height on each `<img>` to avoid layout shift. Commit `feat: add Money Coach screenshots`.
 
 ### Task 4: Verify
-- [ ] **Step 1:** Fill `linkedin` and `appName` once Bayron gives them (or leave and report). Run `npm run check`. Expected: PASS when both are real; otherwise FAIL naming exactly what is missing.
+- [ ] **Step 1:** Fill `linkedin` once Bayron gives it (or leave and report). Run `npm run check`. Expected: PASS when linkedin is real; otherwise FAIL naming exactly what is missing.
 - [ ] **Step 2:** Run Lighthouse (mobile) on `out/` served locally. Expected: Performance, Accessibility, Best Practices, SEO all ≥ 90. Fix what drags them down.
 - [ ] **Step 3:** Commit `chore: verify build`.
 
@@ -61,4 +61,4 @@
 - [ ] **Step 1:** Ask OK, then `gh repo create ettubayron-prog/portfolio --public --source . --push`.
 - [ ] **Step 2:** Bayron runs `vercel login`; then deploy, name `bayroncruz`, else closest free name. Production deploy needs his OK.
 - [ ] **Step 3:** Enable Analytics in the Vercel project. Open the live URL, confirm hero, images, Resume PDF download.
-- [ ] **Step 4:** Report what Bayron still adds: LinkedIn URL, app name, CUNY Perks card later.
+- [ ] **Step 4:** Report what Bayron still adds: LinkedIn URL, CUNY Perks card later.
