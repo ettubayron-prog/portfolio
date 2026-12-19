@@ -3,25 +3,35 @@ const jobs = [
     org: "Target",
     place: "Forest Hills, NY",
     role: "Small Format Team Member",
-    dates: "Sept 2026 – Present",
+    dates: "Sept 2026–Present",
     lines: [
-      "Check out 50+ guests a shift, with no cash shortages.",
+      "Check out 50+ guests a shift with no cash shortages.",
       "Find and hand out about 20 online pickup orders a shift.",
+      "Trusted to open on my own on morning shifts.",
+      "Help coworkers who are new to a task until they can do it alone.",
     ],
   },
   {
-    org: "Academy of Innovative Technology High School",
+    org: "AOIT High School",
     place: "Brooklyn, NY",
     role: "Teacher Assistant, English as a New Language (volunteer)",
-    dates: "Sept 2025 – June 2026",
-    lines: ["Asked my former ENL teacher to let me assist; supported English learners and newly arrived students in class."],
+    dates: "Sept 2025–June 2026",
+    lines: [
+      "Asked my former ENL teacher if I could assist in her class.",
+      "Helped about 20 English learners, 8 of whom came to me for help throughout every class.",
+      "Helped students write their essays, then graded them with written feedback for the teacher to review; she kept my grade over 95% of the time.",
+    ],
   },
   {
-    org: "Academy of Innovative Technology High School",
+    org: "AOIT High School",
     place: "Brooklyn, NY",
     role: "Main Office & School Store Assistant (volunteer)",
-    dates: "Sept 2025 – June 2026",
-    lines: ["Asked the main office if I could help; helped run the school snack store."],
+    dates: "Sept 2025–June 2026",
+    lines: [
+      "Helped parents, students and staff with daily requests, from printing documents to preparing letters mailed to families.",
+      "Ran the school store day to day: restocked, tracked what was running low, sold and handled returns.",
+      "Logged every item sold so each day's cash count could be matched against sales.",
+    ],
   },
 ];
 

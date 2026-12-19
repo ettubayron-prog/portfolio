@@ -2,7 +2,7 @@ const schools = [
   {
     name: "Borough of Manhattan Community College (CUNY)",
     place: "New York, NY",
-    detail: "A.S. in Computer Information Systems (undeclared), expected May 2028",
+    detail: "A.A.S. in Computer Information Systems, expected May 2028",
   },
   {
     name: "University at Albany (dual enrollment)",
