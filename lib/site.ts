@@ -10,5 +10,10 @@ export const site = {
   resume: "/Bayron_Cruz_Resume.pdf",
   photo: "/photo.jpg",
   appName,
+  stats: [
+    { value: "900+", label: "day Duolingo streak" },
+    { value: "$5,000", label: "Ryan T. Herich scholarship (Bold.org)" },
+    { value: "1", label: "app built and shipped" },
+  ],
   about: `I taught myself English and have kept a ${appName} streak of more than 900 days. My high school was called the Academy of Innovative Technology, but it never gave me a technology class, so I learned to build on my own. I built Money Coach because I wanted to see where my Target paycheck was going. I'm studying at BMCC and want to work where finance and technology meet.`,
 };

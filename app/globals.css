@@ -4,6 +4,7 @@
   --color-navy: #0B3A6E;
   --color-paper: #FAF8F3;
   --font-sans: var(--font-geist-sans);
+  --font-serif: var(--font-newsreader), Georgia, serif;
 }
 
 body {

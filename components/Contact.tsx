@@ -4,8 +4,8 @@ const link = "inline-flex min-h-11 items-center font-medium text-navy underline 
 
 export default function Contact() {
   return (
-    <section id="contact" className="mx-auto max-w-3xl px-5 py-6 pb-12">
-      <h2 className="text-xl font-bold text-navy">Contact</h2>
+    <section id="contact" className="mx-auto max-w-3xl border-t border-navy/10 px-5 py-10 sm:py-14">
+      <h2 className="font-serif text-3xl font-semibold text-navy">Contact</h2>
       <ul className="mt-2 flex flex-col">
         <li><a href={`mailto:${site.email}`} className={link}>{site.email}</a></li>
         <li><a href={site.linkedin} className={link}>LinkedIn</a></li>
