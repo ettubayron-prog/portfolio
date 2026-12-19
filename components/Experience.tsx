@@ -12,9 +12,16 @@ const jobs = [
   {
     org: "Academy of Innovative Technology High School",
     place: "Brooklyn, NY",
-    role: "Teacher Assistant (ENL) and Main Office & School Store volunteer",
+    role: "Teacher Assistant, English as a New Language (volunteer)",
     dates: "Sept 2025 – June 2026",
-    lines: ["I asked for both roles myself."],
+    lines: ["Asked my former ENL teacher to let me assist; supported English learners and newly arrived students in class."],
+  },
+  {
+    org: "Academy of Innovative Technology High School",
+    place: "Brooklyn, NY",
+    role: "Main Office & School Store Assistant (volunteer)",
+    dates: "Sept 2025 – June 2026",
+    lines: ["Asked the main office if I could help; helped run the school snack store."],
   },
 ];
 
@@ -30,7 +37,7 @@ export default function Experience() {
       <h2 className="font-serif text-3xl font-semibold text-navy">Experience</h2>
       <ul className="mt-4 flex flex-col gap-6">
         {jobs.map((j) => (
-          <li key={j.org}>
+          <li key={j.role}>
             <p className="font-semibold text-navy">
               {j.org}, <span className="font-normal">{j.place}</span>
             </p>

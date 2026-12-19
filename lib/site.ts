@@ -13,7 +13,11 @@ export const site = {
   stats: [
     { value: "900+", label: "day Duolingo streak" },
     { value: "$5,000", label: "Ryan T. Herich scholarship (Bold.org)" },
-    { value: "1", label: "app built and shipped" },
+    { value: "3.7", label: "GPA, Principal's Honor Roll 3 years" },
   ],
-  about: `I taught myself English and have kept a ${appName} streak of more than 900 days. My high school was called the Academy of Innovative Technology, but it never gave me a technology class, so I learned to build on my own. I built Money Coach because I wanted to see where my Target paycheck was going. I'm studying at BMCC and want to work where finance and technology meet.`,
+  about: [
+    `I'm a first-year student at BMCC (CUNY) in New York. I taught myself English and have kept a ${appName} streak of more than 900 days. When something matters to me, I don't stop.`,
+    "My high school was called the Academy of Innovative Technology, but it never gave me a technology class, so I learned to build on my own. I built Money Coach because I wanted to see where my Target paycheck was going, and I found and fixed a bug that counted that paycheck twice.",
+    "In my free time I read history. I want to work where finance and technology meet, and I'm looking for internships for summer 2027.",
+  ],
 };

@@ -6,7 +6,11 @@ export default function About() {
       <h2 className="font-serif text-3xl font-semibold text-navy">About</h2>
       <div className="mt-3 flex flex-col gap-4 sm:flex-row sm:items-start">
         <img src={site.photo} alt="Bayron Cruz" width={645} height={800} loading="lazy" className="h-auto w-40 rounded-lg" />
-        <p>{site.about}</p>
+        <div className="flex flex-col gap-4">
+          {site.about.map((p) => (
+            <p key={p}>{p}</p>
+          ))}
+        </div>
       </div>
     </section>
   );
