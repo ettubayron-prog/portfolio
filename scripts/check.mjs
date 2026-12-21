@@ -1,7 +1,7 @@
 import { existsSync, readFileSync } from "node:fs";
 
 const errors = [];
-for (const f of ["out/photo.jpg", "out/Bayron_Cruz_Resume.pdf"]) {
+for (const f of ["out/photo.jpg", "out/Bayron_Cruz_Resume.pdf", "out/og.png"]) {
   if (!existsSync(f)) errors.push(`missing ${f}`);
 }
 if (!existsSync("out/index.html")) {

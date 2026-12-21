@@ -14,14 +14,20 @@ const newsreader = Newsreader({
   subsets: ["latin"],
 });
 
+const title = "Bayron Cruz | Finance and tech internships, summer 2027";
+
 export const metadata: Metadata = {
-  title: "Bayron Cruz",
+  metadataBase: new URL("https://bayroncruz.vercel.app"),
+  title,
   description: site.tagline,
   openGraph: {
-    title: "Bayron Cruz",
+    title,
     description: site.tagline,
     type: "website",
+    url: "/",
+    images: [{ url: "/og.png", width: 1200, height: 630, alt: "Bayron Cruz, CIS student at BMCC (CUNY). Building tools for money and school." }],
   },
+  twitter: { card: "summary_large_image" },
 };
 
 export default function RootLayout({ children }: LayoutProps<"/">) {

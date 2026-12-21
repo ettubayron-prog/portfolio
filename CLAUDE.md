@@ -15,6 +15,9 @@
 - Copy lives in lib/site.ts and in the section components. Project cards are data in components/Projects.tsx.
 - The demo video stays hidden while empty.
 - Every project card: Problem, What I built, The hard part (collapsed stories), Result. A story that names a test needs that test to exist in the source repo.
+- Link preview image is app/og.png/route.tsx, not opengraph-image: a static export writes that one without an extension.
 - `npm run check` builds and fails on placeholders, missing files or phone-like numbers.
 - Headless Chrome cannot go narrower than about 500px. Check phone widths in an emulated viewport.
+- Lighthouse on a local copy loses best-practices points for one console error: the Vercel Analytics script 404s off Vercel.
+- LinkedIn answers 999 to scripts. Check that link in a real browser.
 - Ask before pushing or deploying to production.
