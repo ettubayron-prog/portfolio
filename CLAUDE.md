@@ -17,7 +17,8 @@
 - Stats start with the scholarship.
 - The testimonial stays hidden until it is a real quote used with the person's permission.
 - A phone-only email bar appears after the hero buttons scroll away and hides at Contact.
-- The demo video (public/money-coach-demo.mp4, sample data only) is hidden if demoVideo is empty.
+- Money Coach screenshots and the demo video load from money-coach-app/docs (sample data only), which its Media workflow regenerates. The copies in public/ are fallbacks. CUNY Perks screenshots load from cuny-perks/public/press.
+- The video is hidden if demoVideo is empty.
 - Each card shows "Active project · updated [date]" from the last commit of its public repo (lib/lastCommit.ts). The date is read at build time, so it moves only on a redeploy.
 - Every project card: Problem, What I built, The hard part (first story open, the rest collapsed), Result. A story that names a test needs that test to exist in the source repo.
 - Link preview image is app/og.png/route.tsx, not opengraph-image: a static export writes that one without an extension.
@@ -26,4 +27,3 @@
 - Lighthouse on a local copy loses best-practices points for one console error: the Vercel Analytics script 404s off Vercel.
 - LinkedIn answers 999 to scripts. Check that link in a real browser.
 - Ask before pushing or deploying to production.
-- Do not make new Money Coach screenshots or videos until the owner asks: the app is still changing.

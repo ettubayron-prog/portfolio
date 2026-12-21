@@ -1,5 +1,22 @@
 import { site } from "@/lib/site";
 
+// Digits appear one after another; the whole value stays readable for screen readers and search.
+function Digits({ value }: { value: string }) {
+  if (!/\d{3}/.test(value.replace(",", ""))) return value;
+  return (
+    <>
+      <span className="sr-only select-none">{value}</span>
+      <span aria-hidden>
+        {[...value].map((c, i) => (
+          <span key={i} className="digit" style={{ animationDelay: `${i * 90}ms` }}>
+            {c}
+          </span>
+        ))}
+      </span>
+    </>
+  );
+}
+
 const btn = "inline-flex min-h-11 items-center justify-center rounded-md px-5 font-medium";
 
 export default function Hero() {
@@ -18,7 +35,9 @@ export default function Hero() {
     <ul className="mt-8 grid gap-2 border-t border-navy/15 pt-6 sm:grid-cols-3 sm:gap-6">
         {site.stats.map((s) => (
           <li key={s.label} className="flex items-baseline gap-3 sm:block">
-            <span className="block w-28 shrink-0 font-serif sm:w-auto text-3xl font-semibold text-navy">{s.value}</span>
+            <span className="block w-28 shrink-0 font-serif sm:w-auto text-3xl font-semibold text-navy">
+              <Digits value={s.value} />
+            </span>
             {"href" in s ? (
               <a href={s.href} className="text-sm text-navy/80 underline underline-offset-4">{s.label}</a>
             ) : (

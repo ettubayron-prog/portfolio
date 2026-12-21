@@ -18,3 +18,17 @@ body {
   outline: 3px solid #0B3A6E;
   outline-offset: 2px;
 }
+
+@media (prefers-reduced-motion: no-preference) {
+  .digit {
+    display: inline-block;
+    animation: digit-in 400ms ease-out both;
+  }
+}
+
+@keyframes digit-in {
+  from {
+    opacity: 0;
+    transform: translateY(0.4em);
+  }
+}

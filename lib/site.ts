@@ -14,7 +14,8 @@ export const site = {
   perksUrl: "https://cuny-perks.vercel.app",
   perksRepo: "https://github.com/ettubayron-prog/cuny-perks",
   // MP4 path (put the file in public/) or Loom share link. Empty hides the video.
-  demoVideo: "", // Hidden until the app is stable. The file is public/money-coach-demo.mp4.
+  demoVideo: "https://raw.githubusercontent.com/ettubayron-prog/money-coach-app/main/docs/demo.mp4",
+  demoFallback: "/money-coach-demo.mp4",
   demoPoster: "/shots/home.webp",
   // Order matters: the first number sets the frame for the rest.
   stats: [
@@ -25,7 +26,11 @@ export const site = {
   // Last line before the contact button. People remember how a page ends.
   closing: "If you need someone who checks the numbers twice, email me.",
   // A line from someone who has seen me work, used only with their OK. Empty hides it.
-  testimonial: { quote: "", name: "", role: "" },
+  testimonial: {
+    quote: "I will never forget your breakdown of the Electoral College… [Your] feedback will forever change the way that I teach.",
+    name: "Ms. Urena",
+    role: "AP U.S. Government and Civics teacher, AOIT High School",
+  },
   about: [
     `I'm a first-year student at BMCC (CUNY) in New York. I taught myself English and have kept a ${appName} streak of more than 900 days. When something matters to me, I don't stop.`,
     "My high school was called the Academy of Innovative Technology, but it never gave me a technology class, so I learned to build on my own.",
