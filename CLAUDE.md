@@ -13,7 +13,8 @@
 
 ## Code and checks
 - Copy lives in lib/site.ts and in the section components. Project cards are data in components/Projects.tsx.
-- The demo video and each "How I built it" block stay hidden while empty.
+- The demo video stays hidden while empty.
+- Every project card: Problem, What I built, The hard part (collapsed stories), Result. A story that names a test needs that test to exist in the source repo.
 - `npm run check` builds and fails on placeholders, missing files or phone-like numbers.
 - Headless Chrome cannot go narrower than about 500px. Check phone widths in an emulated viewport.
 - Ask before pushing or deploying to production.

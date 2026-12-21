@@ -4,13 +4,14 @@ import Shots, { type Shot } from "./Shots";
 
 type Project = {
   name: string;
-  description: string;
+  problem: string;
+  built: string;
   stack: string;
+  result: string;
   links: { label: string; href: string }[];
   shots: Shot[];
   caption?: string;
   video?: string;
-  why?: string;
   how: { title: string; body: string }[];
 };
 
@@ -20,9 +21,11 @@ const web = { width: 390, height: 844 };
 const projects: Project[] = [
   {
     name: "Money Coach",
-    description:
+    problem: "I wanted to see where my Target paycheck was going.",
+    built:
       "A phone-first budgeting app that imports bank data, sorts spending with Claude and emails you before a bill is due. I built it to see where my money goes, to catch savings like a student discount on a subscription I already pay for. The screens show sample data.",
     stack: "Next.js, TypeScript, Tailwind CSS, shadcn/ui, Supabase, Claude API, Plaid, Resend, Vitest, GitHub Actions, Vercel",
+    result: "Public repo with CI that runs lint, typecheck, build and tests on every push.",
     links: [{ label: "View repo", href: site.repoUrl }],
     video: site.demoVideo,
     caption: "demo data",
@@ -44,9 +47,11 @@ const projects: Project[] = [
   },
   {
     name: "CUNY Perks",
-    description:
-      "A free, searchable guide to the perks and discounts CUNY students get, filtered by college. Each perk links to its official source and shows when I last checked it.",
+    problem: "A course site asked me for $149. CUNY students can take that course free at some campuses.",
+    built: "A free, searchable guide to CUNY student perks and discounts, filtered by college.",
     stack: "Next.js, TypeScript, Tailwind CSS, Vitest, Vercel",
+    // TODO: add visitor numbers from Vercel Analytics once there is data. Show nothing until then.
+    result: "Live. Each perk links to its official source and shows when I last checked it.",
     links: [
       { label: "Live site", href: site.perksUrl },
       { label: "View repo", href: site.perksRepo },
@@ -55,13 +60,16 @@ const projects: Project[] = [
       { src: "/shots/cuny-home.webp", alt: "CUNY Perks home page with search and categories", ...web },
       { src: "/shots/cuny-bmcc.webp", alt: "CUNY Perks list filtered to Borough of Manhattan Community College", ...web },
     ],
-    why: "This December I signed up for Bloomberg Market Concepts and the site asked me for $149. Then I found out CUNY students can take it for free on the Bloomberg terminals at some CUNY colleges. The information existed, but it was buried in pages of text that most students never read. CUNY Perks puts verified perks in one place, with as little text as possible, so nobody pays for something they already have.",
-    // Add "How I built it" stories here; the heading stays hidden while this is empty.
-    how: [],
+    how: [
+      {
+        title: "The filter that hid free food",
+        body: "When I picked BMCC in the college filter, the list dropped from 62 perks to 39. It was hiding five food pantries at other campuses that any CUNY student can use. I changed the filter so it hides only perks limited to a different college, and I added a test that fails if those pantries disappear again.",
+      },
+    ],
   },
 ];
 
-const subheading = "font-serif text-xl font-semibold text-navy";
+const label = "font-serif text-lg font-semibold text-navy";
 
 export default function Projects() {
   return (
@@ -70,29 +78,28 @@ export default function Projects() {
       {projects.map((p) => (
         <article key={p.name} className="mt-4 rounded-lg border border-navy/20 bg-white p-4">
           <h3 className="font-serif text-2xl font-semibold text-navy">{p.name}</h3>
-          <p className="mt-2">{p.description}</p>
-          <p className="mt-2 text-sm text-navy/80">{p.stack}</p>
           <DemoVideo src={p.video ?? ""} title={`${p.name} demo video`} />
+          <dl className="mt-3 flex flex-col gap-3">
+            <div>
+              <dt className={label}>Problem</dt>
+              <dd>{p.problem}</dd>
+            </div>
+            <div>
+              <dt className={label}>What I built</dt>
+              <dd>{p.built}</dd>
+              <dd className="mt-1 text-sm text-navy/80">{p.stack}</dd>
+            </div>
+          </dl>
           <Shots shots={p.shots} caption={p.caption} />
-          {p.why && (
-            <div className="mt-8 border-t border-navy/15 pt-6">
-              <h4 className={subheading}>Why I built it</h4>
-              <p className="mt-2">{p.why}</p>
-            </div>
-          )}
-          {p.how.length > 0 && (
-            <div className="mt-8 border-t border-navy/15 pt-6">
-              <h4 className={subheading}>How I built it</h4>
-              <ol className="mt-3 flex flex-col gap-5">
-                {p.how.map((s) => (
-                  <li key={s.title}>
-                    <h5 className="font-semibold text-navy">{s.title}</h5>
-                    <p className="mt-1">{s.body}</p>
-                  </li>
-                ))}
-              </ol>
-            </div>
-          )}
+          <h4 className={`${label} mt-4`}>The hard part</h4>
+          {p.how.map((s) => (
+            <details key={s.title} className="border-b border-navy/10">
+              <summary className="min-h-11 cursor-pointer py-2 font-semibold text-navy">{s.title}</summary>
+              <p className="pb-3">{s.body}</p>
+            </details>
+          ))}
+          <h4 className={`${label} mt-4`}>Result</h4>
+          <p>{p.result}</p>
           <div className="mt-4 flex flex-wrap gap-6">
             {p.links.map((l) => (
               <a key={l.href} href={l.href} className="inline-flex min-h-11 items-center font-medium text-navy underline underline-offset-4">

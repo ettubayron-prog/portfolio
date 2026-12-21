@@ -8,7 +8,7 @@ export default function Hero() {
       <h1 className="font-serif text-5xl font-semibold leading-none text-navy sm:text-7xl">{site.name}</h1>
       <p className="mt-4 text-lg text-navy/90 sm:text-xl">{site.tagline}</p>
       <div className="mt-5 flex flex-wrap gap-3">
-        <a href={`mailto:${site.email}`} className={`${btn} bg-navy text-white`}>Email me</a>
+        <a href={`mailto:${site.email}`} className={`${btn} w-full bg-navy text-white sm:w-auto`}>Email me</a>
         <a href={site.resume} className={`${btn} border-2 border-navy text-navy`}>Resume (PDF)</a>
         <a href={site.github} className={`${btn} border-2 border-navy text-navy`}>GitHub</a>
       </div>
