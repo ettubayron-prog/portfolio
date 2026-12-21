@@ -26,3 +26,4 @@
 - Lighthouse on a local copy loses best-practices points for one console error: the Vercel Analytics script 404s off Vercel.
 - LinkedIn answers 999 to scripts. Check that link in a real browser.
 - Ask before pushing or deploying to production.
+- Do not make new Money Coach screenshots or videos until the owner asks: the app is still changing.
