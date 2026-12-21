@@ -11,6 +11,7 @@ if (!existsSync("out/index.html")) {
   for (const bad of ["LINKEDIN_URL", "{{", "Coming soon"]) {
     if (html.includes(bad)) errors.push(`out/index.html contains "${bad}"`);
   }
+  if ((html.match(/Active project/g) ?? []).length < 2) errors.push("out/index.html is missing the project update dates");
   if (/\(?\d{3}\)?[-. ]\d{3}[-. ]\d{4}/.test(html)) errors.push("out/index.html looks like it has a phone number");
 }
 if (errors.length) {

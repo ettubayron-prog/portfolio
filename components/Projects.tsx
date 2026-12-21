@@ -1,3 +1,4 @@
+import { lastCommit } from "@/lib/lastCommit";
 import { site } from "@/lib/site";
 import DemoVideo from "./DemoVideo";
 import Shots, { type Shot } from "./Shots";
@@ -8,6 +9,7 @@ type Project = {
   built: string;
   stack: string;
   result: string;
+  repo: string;
   links: { label: string; href: string }[];
   shots: Shot[];
   caption?: string;
@@ -26,6 +28,7 @@ const projects: Project[] = [
       "A phone-first budgeting app that imports bank data, sorts spending with Claude and emails you before a bill is due. I built it to see where my money goes, to catch savings like a student discount on a subscription I already pay for. The screens show sample data.",
     stack: "Next.js, TypeScript, Tailwind CSS, shadcn/ui, Supabase, Claude API, Plaid, Resend, Vitest, GitHub Actions, Vercel",
     result: "Public repo with CI that runs lint, typecheck, build and tests on every push.",
+    repo: site.repoUrl,
     links: [{ label: "View repo", href: site.repoUrl }],
     video: site.demoVideo,
     caption: "demo data",
@@ -52,6 +55,7 @@ const projects: Project[] = [
     stack: "Next.js, TypeScript, Tailwind CSS, Vitest, Vercel",
     // TODO: add visitor numbers from Vercel Analytics once there is data. Show nothing until then.
     result: "Live. Each perk links to its official source and shows when I last checked it.",
+    repo: site.perksRepo,
     links: [
       { label: "Live site", href: site.perksUrl },
       { label: "View repo", href: site.perksRepo },
@@ -71,13 +75,15 @@ const projects: Project[] = [
 
 const label = "font-serif text-lg font-semibold text-navy";
 
-export default function Projects() {
+export default async function Projects() {
+  const updated = await Promise.all(projects.map((p) => lastCommit(p.repo)));
   return (
     <section id="projects" className="mx-auto max-w-3xl border-t border-navy/10 px-5 py-10 sm:py-14">
       <h2 className="font-serif text-3xl font-semibold text-navy">Projects</h2>
-      {projects.map((p) => (
+      {projects.map((p, i) => (
         <article key={p.name} className="mt-4 rounded-lg border border-navy/20 bg-white p-4">
           <h3 className="font-serif text-2xl font-semibold text-navy">{p.name}</h3>
+          <p className="text-sm text-navy/80">Active project · updated {updated[i]}</p>
           <DemoVideo src={p.video ?? ""} title={`${p.name} demo video`} />
           <dl className="mt-3 flex flex-col gap-3">
             <div>
@@ -92,8 +98,8 @@ export default function Projects() {
           </dl>
           <Shots shots={p.shots} caption={p.caption} />
           <h4 className={`${label} mt-4`}>The hard part</h4>
-          {p.how.map((s) => (
-            <details key={s.title} className="border-b border-navy/10">
+          {p.how.map((s, n) => (
+            <details key={s.title} open={n === 0} className="border-b border-navy/10">
               <summary className="min-h-11 cursor-pointer py-2 font-semibold text-navy">{s.title}</summary>
               <p className="pb-3">{s.body}</p>
             </details>
