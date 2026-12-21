@@ -15,7 +15,7 @@ export const site = {
   // MP4 path (put the file in public/) or Loom share link. Empty hides the video.
   demoVideo: "",
   stats: [
-    { value: "62", label: "verified CUNY perks", href: "https://cuny-perks.vercel.app" },
+    { value: "2", label: "apps live", href: "#projects" },
     { value: "$5,000", label: "Ryan T. Herich scholarship (Bold.org)" },
     { value: "3.7", label: "high school GPA, Principal's Honor Roll 3 years" },
   ],

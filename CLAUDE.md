@@ -6,7 +6,9 @@
 - Every fact, number and skill must already be on the site or come from the owner. Ask if it is missing.
 - Check claims against the source repo before publishing (perk count, stack lines, what a feature does).
 - Writing: plain English, sentence-case headings, straight quotes, no em dashes, no buzzwords, no "not just X, but Y".
-- The resume PDF in public/ is a static file the owner replaces by hand. After editing Education, Experience or Honors, tell them what the PDF still says.
+- No perk counts anywhere (owner: the number changes all the time).
+- The resume source is resume/resume.html. Print it with headless Chrome to public/Bayron_Cruz_Resume.pdf and check it is one page. Keep ligatures off, or "Office" extracts as "Of ice".
+- After editing Education, Experience or Honors, tell the owner what the resume still says differently.
 
 ## Code and checks
 - Copy lives in lib/site.ts and in the section components. Project cards are data in components/Projects.tsx.

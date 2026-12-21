@@ -21,7 +21,7 @@ const projects: Project[] = [
   {
     name: "Money Coach",
     description:
-      "A phone-first budgeting app that imports bank data, sorts spending with Claude and emails you before a bill is due. I built it to see where my money goes and to catch savings, like a student discount on a subscription I already pay for. I built it for my own money. The screens show sample data.",
+      "A phone-first budgeting app that imports bank data, sorts spending with Claude and emails you before a bill is due. I built it to see where my money goes, to catch savings like a student discount on a subscription I already pay for. The screens show sample data.",
     stack: "Next.js, TypeScript, Tailwind CSS, shadcn/ui, Supabase, Claude API, Plaid, Resend, Vitest, GitHub Actions, Vercel",
     links: [{ label: "View repo", href: site.repoUrl }],
     video: site.demoVideo,
@@ -52,10 +52,10 @@ const projects: Project[] = [
       { label: "View repo", href: site.perksRepo },
     ],
     shots: [
-      { src: "/shots/cuny-home.webp", alt: "CUNY Perks home page with search, categories and 62 perks", ...web },
+      { src: "/shots/cuny-home.webp", alt: "CUNY Perks home page with search and categories", ...web },
       { src: "/shots/cuny-bmcc.webp", alt: "CUNY Perks list filtered to Borough of Manhattan Community College", ...web },
     ],
-    why: "This December I signed up for Bloomberg Market Concepts and the site asked me for $149. Then I found out CUNY students can take it for free on the Bloomberg terminals at some CUNY colleges. The information existed, but it was buried in pages of text that most students never read. CUNY Perks puts 62 verified perks in one place, with as little text as possible, so nobody pays for something they already have.",
+    why: "This December I signed up for Bloomberg Market Concepts and the site asked me for $149. Then I found out CUNY students can take it for free on the Bloomberg terminals at some CUNY colleges. The information existed, but it was buried in pages of text that most students never read. CUNY Perks puts verified perks in one place, with as little text as possible, so nobody pays for something they already have.",
     // Add "How I built it" stories here; the heading stays hidden while this is empty.
     how: [],
   },
