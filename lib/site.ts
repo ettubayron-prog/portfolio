@@ -14,7 +14,7 @@ export const site = {
   perksUrl: "https://cuny-perks.vercel.app",
   perksRepo: "https://github.com/ettubayron-prog/cuny-perks",
   // MP4 path (put the file in public/) or Loom share link. Empty hides the video.
-  demoVideo: "/money-coach-demo.mp4",
+  demoVideo: "", // Hidden until the app is stable. The file is public/money-coach-demo.mp4.
   demoPoster: "/shots/home.webp",
   // Order matters: the first number sets the frame for the rest.
   stats: [
