@@ -17,7 +17,6 @@ export const site = {
   stats: [
     { value: "2", label: "apps live", href: "#projects" },
     { value: "$5,000", label: "Ryan T. Herich scholarship (Bold.org)" },
-    { value: "3.7", label: "high school GPA, Principal's Honor Roll 3 years" },
   ],
   about: [
     `I'm a first-year student at BMCC (CUNY) in New York. I taught myself English and have kept a ${appName} streak of more than 900 days. When something matters to me, I don't stop.`,
