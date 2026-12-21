@@ -9,18 +9,26 @@ export const site = {
   linkedin: "https://www.linkedin.com/in/bayron-cruz-620a2a427/",
   resume: "/Bayron_Cruz_Resume.pdf",
   photo: "/photo.jpg",
+  face: "/photo-face.webp",
   appName,
   perksUrl: "https://cuny-perks.vercel.app",
   perksRepo: "https://github.com/ettubayron-prog/cuny-perks",
   // MP4 path (put the file in public/) or Loom share link. Empty hides the video.
-  demoVideo: "",
+  demoVideo: "/money-coach-demo.mp4",
+  demoPoster: "/shots/home.webp",
+  // Order matters: the first number sets the frame for the rest.
   stats: [
-    { value: "2", label: "apps live", href: "#projects" },
     { value: "$5,000", label: "Ryan T. Herich scholarship (Bold.org)" },
+    { value: "900+", label: `day ${appName} streak` },
+    { value: "2", label: "apps live", href: "#projects" },
   ],
+  // Last line before the contact button. People remember how a page ends.
+  closing: "If you need someone who checks the numbers twice, email me.",
+  // A line from someone who has seen me work, used only with their OK. Empty hides it.
+  testimonial: { quote: "", name: "", role: "" },
   about: [
     `I'm a first-year student at BMCC (CUNY) in New York. I taught myself English and have kept a ${appName} streak of more than 900 days. When something matters to me, I don't stop.`,
-    "My high school was called the Academy of Innovative Technology, but it never gave me a technology class, so I learned to build on my own. I built Money Coach because I wanted to see where my Target paycheck was going, and I found and fixed a bug that counted that paycheck twice.",
+    "My high school was called the Academy of Innovative Technology, but it never gave me a technology class, so I learned to build on my own.",
     "In my free time I read history. I want to work where finance and technology meet.",
   ],
 };

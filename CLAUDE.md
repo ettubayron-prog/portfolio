@@ -13,7 +13,11 @@
 
 ## Code and checks
 - Copy lives in lib/site.ts and in the section components. Project cards are data in components/Projects.tsx.
-- The demo video stays hidden while empty.
+- The hero shows a cropped face photo (public/photo-face.webp) next to the name.
+- Stats start with the scholarship.
+- The testimonial stays hidden until it is a real quote used with the person's permission.
+- A phone-only email bar appears after the hero buttons scroll away and hides at Contact.
+- The demo video (public/money-coach-demo.mp4, sample data only) is hidden if demoVideo is empty.
 - Each card shows "Active project · updated [date]" from the last commit of its public repo (lib/lastCommit.ts). The date is read at build time, so it moves only on a redeploy.
 - Every project card: Problem, What I built, The hard part (first story open, the rest collapsed), Result. A story that names a test needs that test to exist in the source repo.
 - Link preview image is app/og.png/route.tsx, not opengraph-image: a static export writes that one without an extension.

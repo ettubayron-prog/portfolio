@@ -14,6 +14,7 @@ type Project = {
   shots: Shot[];
   caption?: string;
   video?: string;
+  poster?: string;
   how: { title: string; body: string }[];
 };
 
@@ -25,15 +26,15 @@ const projects: Project[] = [
     name: "Money Coach",
     problem: "I wanted to see where my Target paycheck was going.",
     built:
-      "A phone-first budgeting app that imports bank data, sorts spending with Claude and emails you before a bill is due. I built it to see where my money goes, to catch savings like a student discount on a subscription I already pay for. The screens show sample data.",
+      "A phone-first budgeting app that imports my bank data, sorts my spending with Claude and warns me before a bill is due. I keep adding to it as I find new ways it can save me money.",
     stack: "Next.js, TypeScript, Tailwind CSS, shadcn/ui, Supabase, Claude API, Plaid, Resend, Vitest, GitHub Actions, Vercel",
-    result: "Public repo with CI that runs lint, typecheck, build and tests on every push.",
+    result: "I use it for my own money. The public copy runs lint, typecheck, build and tests on every push.",
     repo: site.repoUrl,
     links: [{ label: "View repo", href: site.repoUrl }],
     video: site.demoVideo,
-    caption: "demo data",
+    poster: site.demoPoster,
+    caption: "Sample data, Dec 2026",
     shots: [
-      { src: "/shots/home.webp", alt: "Money Coach home screen showing safe to spend and budgets", ...phone },
       { src: "/shots/credit-goals.webp", alt: "Money Coach credit goals screen", ...phone },
       { src: "/shots/import.webp", alt: "Money Coach import screen with a statement preview", ...phone },
     ],
@@ -50,7 +51,7 @@ const projects: Project[] = [
   },
   {
     name: "CUNY Perks",
-    problem: "A course site asked me for $149. CUNY students can take that course free at some campuses.",
+    problem: "Bloomberg Market Concepts asked me for $149. CUNY students can take it free on the Bloomberg terminals at some campuses. The information was buried in pages most students never read.",
     built: "A free, searchable guide to CUNY student perks and discounts, filtered by college.",
     stack: "Next.js, TypeScript, Tailwind CSS, Vitest, Vercel",
     // TODO: add visitor numbers from Vercel Analytics once there is data. Show nothing until then.
@@ -60,6 +61,7 @@ const projects: Project[] = [
       { label: "Live site", href: site.perksUrl },
       { label: "View repo", href: site.perksRepo },
     ],
+    caption: "Dec 2026",
     shots: [
       { src: "/shots/cuny-home.webp", alt: "CUNY Perks home page with search and categories", ...web },
       { src: "/shots/cuny-bmcc.webp", alt: "CUNY Perks list filtered to Borough of Manhattan Community College", ...web },
@@ -83,8 +85,14 @@ export default async function Projects() {
       {projects.map((p, i) => (
         <article key={p.name} className="mt-4 rounded-lg border border-navy/20 bg-white p-4">
           <h3 className="font-serif text-2xl font-semibold text-navy">{p.name}</h3>
-          <p className="text-sm text-navy/80">Active project · updated {updated[i]}</p>
-          <DemoVideo src={p.video ?? ""} title={`${p.name} demo video`} />
+          <p className="mt-1 flex items-center gap-2 text-sm text-navy/80">
+            <span aria-hidden className="relative flex h-2.5 w-2.5">
+              <span className="absolute inline-flex h-full w-full animate-ping rounded-full bg-green-500 opacity-60 motion-reduce:hidden" />
+              <span className="relative inline-flex h-2.5 w-2.5 rounded-full bg-green-600" />
+            </span>
+            Active project · updated {updated[i]}
+          </p>
+          <DemoVideo src={p.video ?? ""} poster={p.poster} title={`${p.name} demo video`} />
           <dl className="mt-3 flex flex-col gap-3">
             <div>
               <dt className={label}>Problem</dt>
