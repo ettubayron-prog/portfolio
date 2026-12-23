@@ -28,7 +28,7 @@ const press = `${raw}/cuny-perks/main/public/press`;
 const projects: Project[] = [
   {
     name: "Money Coach",
-    problem: "I wanted to see where my Target paycheck was going.",
+    problem: "I wanted to see where my money was going.",
     built:
       "A phone-first budgeting app that imports my bank data, sorts my spending with Claude and warns me before a bill is due. I keep adding to it as I find new ways it can save me money.",
     stack: "Next.js, TypeScript, Tailwind CSS, shadcn/ui, Supabase, Claude API, Plaid, Resend, Vitest, GitHub Actions, Vercel",
