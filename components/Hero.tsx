@@ -2,7 +2,7 @@ import { site } from "@/lib/site";
 
 // Digits appear one after another; the whole value stays readable for screen readers and search.
 function Digits({ value }: { value: string }) {
-  if (!/\d{3}/.test(value.replace(",", ""))) return value;
+  if (value.replace(/\D/g, "").length < 3) return value;
   return (
     <>
       <span className="sr-only select-none">{value}</span>
@@ -27,6 +27,7 @@ export default function Hero() {
         <h1 className="font-serif text-[2.6rem] font-semibold leading-none text-navy sm:text-7xl">{site.name}</h1>
       </div>
       <p className="mt-4 text-lg text-navy/90 sm:text-xl">{site.tagline}</p>
+      <p className="mt-2 text-base text-navy/80">{site.seeking}</p>
       <div id="hero-actions" className="mt-5 flex flex-wrap gap-3">
         <a href={`mailto:${site.email}`} className={`${btn} w-full bg-navy text-white sm:w-auto`}>Email me</a>
         <a href={site.resume} className={`${btn} border-2 border-navy text-navy`}>Resume (PDF)</a>

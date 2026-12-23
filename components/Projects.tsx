@@ -40,7 +40,7 @@ const projects: Project[] = [
     caption: "Sample data, updated automatically",
     fallbackCaption: "Sample data, Dec 2026",
     shots: [
-      { src: `${coach}/home.png`, fallback: "/shots/home.webp", alt: "Money Coach home screen", ...phone },
+      { src: `${coach}/calendar.png`, fallback: "/shots/calendar.webp", alt: "Money Coach calendar of bills and paydays", ...phone },
       { src: `${coach}/credit-goals.png`, fallback: "/shots/credit-goals.webp", alt: "Money Coach credit goals screen", ...phone },
       { src: `${coach}/import.png`, fallback: "/shots/import.webp", alt: "Money Coach import screen with a statement preview", ...phone },
     ],

@@ -2,7 +2,8 @@ const appName = "Duolingo";
 
 export const site = {
   name: "Bayron Cruz",
-  tagline: "CIS student at BMCC (CUNY). Looking for summer 2027 internships in finance and tech.",
+  tagline: "CIS student at BMCC (CUNY). I build apps that help students keep more of their money.",
+  seeking: "Looking for summer 2027 internships in finance and tech.",
   email: "et.tu.bayron@gmail.com",
   github: "https://github.com/ettubayron-prog",
   repoUrl: "https://github.com/ettubayron-prog/money-coach-app",
@@ -21,7 +22,7 @@ export const site = {
   // Order matters: the first number sets the frame for the rest.
   stats: [
     { value: "$5,000", label: "Ryan T. Herich scholarship (Bold.org)" },
-    { value: "900+", label: `day ${appName} streak` },
+    { value: "3.81", label: "GPA, BMCC" },
     { value: "2", label: "apps live", href: "#projects" },
   ],
   // Last line before the contact button. People remember how a page ends.

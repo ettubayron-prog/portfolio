@@ -23,7 +23,7 @@ export default function Shots({ shots, caption, fallbackCaption }: Props) {
 
   return (
     <>
-      <ul className="mt-4 grid grid-cols-3 gap-2 sm:gap-4">
+      <ul className={`mt-4 grid gap-2 sm:gap-4 ${shots.length === 2 ? "grid-cols-2" : "grid-cols-3"}`}>
         {shots.map((s) => (
           <li key={s.src}>
             <button

@@ -19,10 +19,10 @@ const title = "Bayron Cruz | Finance and tech internships, summer 2027";
 export const metadata: Metadata = {
   metadataBase: new URL("https://bayroncruz.vercel.app"),
   title,
-  description: site.tagline,
+  description: `${site.tagline} ${site.seeking}`,
   openGraph: {
     title,
-    description: site.tagline,
+    description: `${site.tagline} ${site.seeking}`,
     type: "website",
     url: "/",
     images: [{ url: "/og.png", width: 1200, height: 630, alt: "Bayron Cruz, CIS student at BMCC (CUNY). Building tools for money and school. Open to summer 2027 internships in finance and tech." }],
