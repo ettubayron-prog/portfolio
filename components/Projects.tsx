@@ -93,6 +93,7 @@ export default async function Projects() {
   return (
     <section id="projects" className="mx-auto max-w-3xl border-t border-navy/10 px-5 py-10 sm:py-14">
       <h2 className="font-serif text-3xl font-semibold text-navy">Projects</h2>
+      <p className="mt-2">I build with Claude Code. I decide what to build, review the changes and test every screen.</p>
       {projects.map((p, i) => (
         <article key={p.name} className="mt-4 rounded-lg border border-navy/20 bg-white p-4">
           <h3 className="font-serif text-2xl font-semibold text-navy">{p.name}</h3>
@@ -106,7 +107,7 @@ export default async function Projects() {
               <img src={`${p.repo}/actions/workflows/ci.yml/badge.svg`} alt={`${p.name} CI status`} height={20} className="h-5 w-auto" />
             </a>
           </div>
-          <DemoVideo src={p.video ?? ""} fallback={site.demoFallback} poster={p.poster} title={`${p.name} demo video`} />
+          <DemoVideo src={p.video ?? ""} fallback={site.demoFallback} poster={p.poster} posterFallback={site.demoPosterFallback} title={`${p.name} demo video`} />
           <dl className="mt-3 flex flex-col gap-3">
             <div>
               <dt className={label}>Problem</dt>

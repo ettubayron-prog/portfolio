@@ -16,7 +16,8 @@ export const site = {
   // MP4 path (put the file in public/) or Loom share link. Empty hides the video.
   demoVideo: "https://raw.githubusercontent.com/ettubayron-prog/money-coach-app/main/docs/demo.mp4",
   demoFallback: "/money-coach-demo.mp4",
-  demoPoster: "/shots/home.webp",
+  demoPoster: "https://raw.githubusercontent.com/ettubayron-prog/money-coach-app/main/docs/screenshots/home.png",
+  demoPosterFallback: "/shots/home.webp",
   // Order matters: the first number sets the frame for the rest.
   stats: [
     { value: "$5,000", label: "Ryan T. Herich scholarship (Bold.org)" },
