@@ -15,8 +15,8 @@ export default function Page() {
       <Hero />
       <Proof />
       <Projects />
-      <Experience />
       <Testimonial />
+      <Experience />
       <Education />
       <Skills />
       <About />

@@ -32,9 +32,9 @@ const projects: Project[] = [
   {
     name: "Money Coach",
     headline: "One number: what I can safely spend.",
-    problem: "I wanted to see where my money was going.",
+    problem: "I wanted to see where my own money goes and catch ways to save, like a student discount on a subscription I already pay for.",
     built:
-      "A phone-first budgeting app that imports my bank data, sorts my spending with Claude and warns me before a bill is due. I keep adding to it as I find new ways it can save me money.",
+      "I wanted to see where my money was going. That was the whole idea. Then more ideas came, and now the app imports my bank data, sorts my spending and warns me before a bill is due.",
     stack: "Next.js, TypeScript, Tailwind CSS, shadcn/ui, Supabase, Claude API, Plaid, Resend, Vitest, GitHub Actions, Vercel",
     result: "I use it for my own money. The public copy runs lint, typecheck, build and tests on every push.",
     repo: site.repoUrl,
@@ -65,9 +65,9 @@ const projects: Project[] = [
   },
   {
     name: "Already Yours",
-    headline: "A $149 finance course, free on some CUNY campuses.",
-    problem: "Bloomberg Market Concepts asked me for $149. CUNY students can take it free on the Bloomberg terminals at some campuses. The information was buried in pages most students never read.",
-    built: "A free, searchable guide to CUNY student perks and discounts, filtered by college.",
+    headline: "$772 a year.\n$0 with your CUNY\u00a0ID.",
+    problem: "Bloomberg Market Concepts asked me for $149. City College and Lehman students can take it free on the terminals at their campus. The information was buried in pages most students never read.",
+    built: "A free, searchable guide to what a CUNY ID already gets you. Pick your college and see the perks you can use.",
     stack: "Next.js, TypeScript, Tailwind CSS, Vitest, Vercel",
     // TODO: add visitor numbers from Vercel Analytics once there is data. Show nothing until then.
     result: "Live. Each perk links to its official source and shows when I last checked it.",
@@ -102,7 +102,7 @@ export default async function Projects() {
           <div className={`scene ${p.scene}`}>
             <div className="wrap text-center">
               <h2 className="text-2xl font-semibold tracking-tight">{p.name}</h2>
-              <p className="big mx-auto mt-4 max-w-[17ch]">{p.headline}</p>
+              <p className={`big mx-auto mt-4 whitespace-pre-line ${p.headline.includes("\n") ? "" : "max-w-[17ch]"}`}>{p.headline}</p>
               <div className="mt-8 flex flex-wrap justify-center gap-3">
                 {p.links.map((l, n) => (
                   <a key={l.href} href={l.href} className={`pill ${n ? "border border-current" : i ? "bg-ink text-white" : "bg-white text-ink"}`}>{l.label}</a>
@@ -113,47 +113,52 @@ export default async function Projects() {
               <Phone shot={p.shots[0]} className={p.video ? "side mt-28" : ""} />
               {p.video && (
                 <div className="phone rise">
-                  <DemoVideo src={p.video} fallback={site.demoFallback} poster={p.poster} title={`${p.name} demo video`} />
+                  <DemoVideo src={p.video} poster={p.poster} title={`${p.name} demo video`} />
                 </div>
               )}
               <Phone shot={p.shots[1]} className={`side mt-28 ${p.video ? "" : "bg-[#f1f3f6] pt-5 [&_img]:rounded-none"}`} />
             </div>
           </div>
           <div className="wrap py-16 sm:py-24">
-            <div className="grid gap-x-16 gap-y-10 md:grid-cols-2">
-              <div>
-                <h3 className={h4}>Problem</h3>
-                <p className="mt-2 max-w-[60ch] text-lg">{p.problem}</p>
+            <p className="mx-auto max-w-[52ch] text-center text-xl leading-relaxed text-pretty">{p.built}</p>
+            <details className="story mt-8">
+              <summary className="pill mx-auto w-fit cursor-pointer border border-current">
+                The story behind it<span className="sr-only">: {p.name}</span>
+              </summary>
+              <div className="mt-12 grid gap-x-16 gap-y-10 md:grid-cols-2">
+                <div>
+                  <h3 className={h4}>Problem</h3>
+                  <p className="mt-2 max-w-[60ch] text-lg">{p.problem}</p>
+                </div>
+                <div>
+                  <h3 className={h4}>Result</h3>
+                  <p className="mt-2 max-w-[60ch] text-lg">{p.result}</p>
+                </div>
+                <div>
+                  <h3 className={h4}>The hard part</h3>
+                  {p.how.map((s, n) => (
+                    <details key={s.title} open={n === 0} className="border-b border-black/15 py-1">
+                      <summary className="min-h-11 cursor-pointer content-center font-medium">{s.title}</summary>
+                      <p className="max-w-[60ch] pb-4">{s.body}</p>
+                    </details>
+                  ))}
+                </div>
+                <div>
+                  <h3 className={h4}>Built with</h3>
+                  <p className="mt-2 max-w-[60ch]">{p.stack}. {p.caption}</p>
+                  <p className="mt-3 flex flex-wrap items-center gap-x-3 text-sm text-black/65">
+                    Active project, updated {updated[i]}
+                    <a href={`${p.repo}/actions/workflows/ci.yml`} className="inline-flex min-h-11 items-center">
+                      <img src={`${p.repo}/actions/workflows/ci.yml/badge.svg`} alt={`${p.name} CI status`} height={20} className="h-5 w-auto" />
+                    </a>
+                  </p>
+                </div>
               </div>
-              <div>
-                <h3 className={h4}>What I built</h3>
-                <p className="mt-2 max-w-[60ch] text-lg">{p.built}</p>
-              </div>
-              <div>
-                <h3 className={h4}>The hard part</h3>
-                {p.how.map((s, n) => (
-                  <details key={s.title} open={n === 0} className="border-b border-black/15 py-1">
-                    <summary className="min-h-11 cursor-pointer content-center font-medium">{s.title}</summary>
-                    <p className="max-w-[60ch] pb-4">{s.body}</p>
-                  </details>
-                ))}
-              </div>
-              <div>
-                <h3 className={h4}>Result</h3>
-                <p className="mt-2 max-w-[60ch] text-lg">{p.result}</p>
-                <p className="mt-4 text-sm text-black/65">Built with {p.stack}. {p.caption}</p>
-                <p className="mt-3 flex flex-wrap items-center gap-x-3 text-sm text-black/65">
-                  Active project, updated {updated[i]}
-                  <a href={`${p.repo}/actions/workflows/ci.yml`} className="inline-flex min-h-11 items-center">
-                    <img src={`${p.repo}/actions/workflows/ci.yml/badge.svg`} alt={`${p.name} CI status`} height={20} className="h-5 w-auto" />
-                  </a>
-                </p>
-              </div>
-            </div>
+            </details>
           </div>
         </article>
       ))}
-      <p className="wrap pb-16 text-lg sm:pb-24">I build with Claude Code. I decide what to build, review the changes and test every screen.</p>
+      <p className="wrap pb-16 text-center text-lg text-balance sm:pb-24">I build with Claude Code. I decide what to build, review the changes and test every screen.</p>
     </div>
   );
 }

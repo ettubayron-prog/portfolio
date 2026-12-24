@@ -1,5 +1,5 @@
 const skills = [
-  { group: "Build", items: "TypeScript, React, Next.js, Tailwind CSS, shadcn/ui" },
+  { group: "My projects run on", items: "TypeScript, React, Next.js, Tailwind CSS, shadcn/ui" },
   { group: "Data and APIs", items: "Supabase, Claude API, Plaid, Resend" },
   { group: "Test and ship", items: "Vitest, GitHub, GitHub Actions, Vercel" },
   { group: "Also", items: "Excel, Spanish (native), English (fluent)" },

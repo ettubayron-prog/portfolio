@@ -13,15 +13,13 @@ export const site = {
   perksUrl: "https://alreadyyours.vercel.app",
   perksRepo: "https://github.com/ettubayron-prog/cuny-perks",
   // MP4 path (put the file in public/) or Loom share link. Empty hides the video.
-  demoVideo: "https://raw.githubusercontent.com/ettubayron-prog/money-coach-app/main/docs/demo.mp4",
-  demoFallback: "/money-coach-demo.mp4",
-  demoPoster: "https://raw.githubusercontent.com/ettubayron-prog/money-coach-app/main/docs/screenshots/home.png",
-  demoPosterFallback: "/shots/home.webp",
-  // Order matters: the first number sets the frame for the rest.
+  // Made by scripts/media.mts in money-coach-app (sample data). The poster is its first frame.
+  demoVideo: "/money-coach-demo.mp4",
+  demoPoster: "/shots/home.webp",
+  // What I made comes first. The scholarship is in Honors only.
   stats: [
-    { value: "$5,000", label: "scholarship." },
-    { value: "3.81", label: "GPA at BMCC." },
     { value: "2", label: "apps built." },
+    { value: "3.81", label: "GPA at BMCC." },
   ],
   // Last line before the contact button. People remember how a page ends.
   closing: "You read all the way down here. We should talk.",

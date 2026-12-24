@@ -1,6 +1,5 @@
 import { site } from "@/lib/site";
 
-// Order matters: the scholarship comes first and sets the frame for the rest.
 export default function Proof() {
   return (
     <section className="wrap py-24 sm:py-36">
