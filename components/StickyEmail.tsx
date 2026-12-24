@@ -35,7 +35,7 @@ export default function StickyEmail() {
       <a
         href={`mailto:${site.email}`}
         tabIndex={show ? 0 : -1}
-        className="flex min-h-11 w-full items-center justify-center rounded-full bg-navy font-medium text-white"
+        className="flex min-h-11 w-full items-center justify-center rounded-full bg-ink font-medium text-white"
       >
         Email me about an internship
       </a>

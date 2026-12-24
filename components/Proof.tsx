@@ -7,7 +7,7 @@ export default function Proof() {
       <p className="statement max-w-[19ch]">
         {site.stats.map((s) => (
           <span key={s.label} className="block">
-            <span className="text-navy">{s.value}</span> {s.label}
+            {s.value} <span className="text-quiet">{s.label}</span>
           </span>
         ))}
       </p>

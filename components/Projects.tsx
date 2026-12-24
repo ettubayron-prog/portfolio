@@ -41,7 +41,7 @@ const projects: Project[] = [
     links: [{ label: "View repo", href: site.repoUrl }],
     video: site.demoVideo,
     poster: site.demoPoster,
-    scene: "bg-ledger text-white",
+    scene: "bg-black text-white [--cast:#1a5a40]",
     caption: "Sample data.",
     shots: [
       { src: `${coach}/calendar.png`, fallback: "/shots/calendar.webp", alt: "Money Coach calendar of bills and paydays", ...phone },
@@ -76,7 +76,7 @@ const projects: Project[] = [
       { label: "Live site", href: site.perksUrl },
       { label: "View repo", href: site.perksRepo },
     ],
-    scene: "bg-ticket text-studio",
+    scene: "bg-mist text-ink [--cast:#ffe7b3]",
     caption: "",
     shots: [
       { src: `${press}/home-390.png`, fallback: "/shots/cuny-home.webp", alt: "Already Yours home page with search and categories", ...web },
@@ -105,7 +105,7 @@ export default async function Projects() {
               <p className="big mx-auto mt-4 max-w-[17ch]">{p.headline}</p>
               <div className="mt-8 flex flex-wrap justify-center gap-3">
                 {p.links.map((l, n) => (
-                  <a key={l.href} href={l.href} className={`pill ${n ? "border border-current" : i ? "bg-studio text-white" : "bg-white text-ledger"}`}>{l.label}</a>
+                  <a key={l.href} href={l.href} className={`pill ${n ? "border border-current" : i ? "bg-ink text-white" : "bg-white text-ink"}`}>{l.label}</a>
                 ))}
               </div>
             </div>
