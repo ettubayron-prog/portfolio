@@ -9,7 +9,7 @@ const geistSans = Geist({
   subsets: ["latin"],
 });
 
-const title = "Bayron Cruz | Finance and tech internships, summer 2027";
+const title = "Bayron Cruz | Open to summer 2027 internships";
 
 export const metadata: Metadata = {
   metadataBase: new URL("https://bayroncruz.vercel.app"),

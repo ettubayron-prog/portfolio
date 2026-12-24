@@ -1,10 +1,8 @@
-const appName = "Duolingo";
-
 export const site = {
   name: "Bayron Cruz",
   // The hero line.
-  pitch: "I build apps that help students keep more of their money.",
-  seeking: "CIS student at BMCC (CUNY). Looking for summer 2027 internships in finance and tech.",
+  pitch: "I'm the one who read the fine print.",
+  seeking: "CIS student at BMCC (CUNY). My summer 2027 is open. I'm looking for an internship.",
   email: "et.tu.bayron@gmail.com",
   github: "https://github.com/ettubayron-prog",
   repoUrl: "https://github.com/ettubayron-prog/money-coach-app",
@@ -12,7 +10,6 @@ export const site = {
   resume: "/Bayron_Cruz_Resume.pdf",
   photo: "/photo.jpg",
   portrait: "/portrait.webp",
-  appName,
   perksUrl: "https://alreadyyours.vercel.app",
   perksRepo: "https://github.com/ettubayron-prog/cuny-perks",
   // MP4 path (put the file in public/) or Loom share link. Empty hides the video.
@@ -27,16 +24,18 @@ export const site = {
     { value: "2", label: "apps live." },
   ],
   // Last line before the contact button. People remember how a page ends.
-  closing: "If you need someone who checks the numbers twice, email me.",
+  closing: "You read all the way down here. We should talk.",
   // A line from someone who has seen me work, used only with their OK. Empty hides it.
   testimonial: {
     quote: "I will never forget your breakdown of the Electoral College… [Your] feedback will forever change the way that I teach.",
     name: "Ms. Urena",
     role: "AP U.S. Government and Civics teacher, AOIT High School",
   },
+  aboutTitle: "Quiet, until there's a point to make.",
   about: [
-    `I'm a first-year student at BMCC (CUNY) in New York. I taught myself English and have kept a ${appName} streak of more than 900 days. When something matters to me, I don't stop.`,
-    "My high school was called the Academy of Innovative Technology, but it never gave me a technology class, so I learned to build on my own.",
-    "In my free time I read history. I want to work where finance and technology meet.",
+    "I graduated from the Academy of Innovative Technology without taking a single technology class, so I learned to build on my own.",
+    "I like history and conversations that get somewhere. I don't like sports, but if I had to pick one, it would be fencing.",
+    "Long manuals don't work for me. Show me one example and let me try it.",
+    "In high school I was a teacher's assistant. I graded essays for the teacher to review, and she kept my grade more than 95% of the time. The other times, I was too blunt.",
   ],
 };

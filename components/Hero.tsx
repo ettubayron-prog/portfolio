@@ -13,7 +13,7 @@ export default function Hero() {
       <div className="hero-foot">
         <div className="wrap flex flex-col gap-5 md:flex-row md:items-end md:justify-between">
           <div>
-            <p className="max-w-[26ch] text-2xl leading-tight font-medium tracking-tight sm:text-3xl">{site.pitch}</p>
+            <p className="max-w-[18ch] text-3xl leading-[1.05] font-semibold tracking-tight text-balance sm:text-5xl">{site.pitch}</p>
             <p className="mt-2 text-white/80">{site.seeking}</p>
           </div>
           <div id="hero-actions" className="flex flex-wrap gap-3">

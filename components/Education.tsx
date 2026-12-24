@@ -2,7 +2,7 @@ const schools = [
   {
     name: "Borough of Manhattan Community College (CUNY)",
     place: "New York, NY",
-    detail: "A.A.S. in Computer Information Systems, expected May 2028. GPA 3.81",
+    detail: "Associate degree in Computer Information Systems, expected May 2028. GPA 3.81",
   },
   {
     name: "University at Albany (dual enrollment)",
@@ -11,7 +11,7 @@ const schools = [
   {
     name: "Academy of Innovative Technology High School",
     place: "Brooklyn, NY",
-    detail: "Graduated June 2026. GPA 3.7, Principal's Honor Roll all three years",
+    detail: "Graduated June 2026. GPA 3.7, Principal's Honor Roll every year",
   },
 ];
 

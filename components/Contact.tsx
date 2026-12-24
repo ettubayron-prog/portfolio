@@ -4,7 +4,7 @@ const link = "inline-flex min-h-11 items-center underline underline-offset-4";
 
 export default function Contact() {
   return (
-    <section id="contact" className="studio mt-16">
+    <section id="contact" className="studio">
       <div className="absolute inset-0 -z-10 bg-[radial-gradient(60%_90%_at_50%_115%,#8b8f97,#3a3c41_40%,transparent)]" aria-hidden />
       <div className="wrap py-24 sm:py-36">
         <h2 className="sr-only">Contact</h2>
