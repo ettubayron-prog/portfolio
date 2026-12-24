@@ -12,7 +12,7 @@ export const site = {
   photo: "/photo.jpg",
   face: "/photo-face.webp",
   appName,
-  perksUrl: "https://cuny-perks.vercel.app",
+  perksUrl: "https://alreadyyours.vercel.app",
   perksRepo: "https://github.com/ettubayron-prog/cuny-perks",
   // MP4 path (put the file in public/) or Loom share link. Empty hides the video.
   demoVideo: "https://raw.githubusercontent.com/ettubayron-prog/money-coach-app/main/docs/demo.mp4",
