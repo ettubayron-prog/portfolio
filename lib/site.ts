@@ -1,7 +1,7 @@
 export const site = {
   name: "Bayron Cruz",
   // The hero line.
-  pitch: "The best card in the room.",
+  pitch: "You'll want me on your side.",
   seeking: "CIS student at BMCC (CUNY). My summer 2027 is open. I'm looking for an internship.",
   email: "et.tu.bayron@gmail.com",
   github: "https://github.com/ettubayron-prog",
