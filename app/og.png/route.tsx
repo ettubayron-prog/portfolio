@@ -14,8 +14,9 @@ export async function GET() {
   return new ImageResponse(
     (
       <div style={{ width: "100%", height: "100%", display: "flex", position: "relative", background: "#000", color: "#fff" }}>
-        <div style={{ position: "absolute", right: -60, top: -65, width: 820, height: 760, display: "flex", background: "radial-gradient(circle at 50% 50%, #8b8f97 0%, #3a3c41 32%, #000 62%)" }} />
-        <img alt="" src={`data:image/png;base64,${portrait}`} width={508} height={630} style={{ position: "absolute", right: 90, bottom: 0 }} />
+        <div style={{ position: "absolute", right: -150, top: -65, width: 820, height: 760, display: "flex", background: "radial-gradient(circle at 50% 50%, #8b8f97 0%, #3a3c41 32%, #000 62%)" }} />
+        <img alt="" src={`data:image/png;base64,${portrait}`} width={508} height={630} style={{ position: "absolute", right: 0, bottom: 0 }} />
+        <div style={{ position: "absolute", right: 0, bottom: 0, width: 620, height: 260, display: "flex", background: "linear-gradient(to bottom, rgba(0,0,0,0), #000 85%)" }} />
         <div style={{ display: "flex", flexDirection: "column", justifyContent: "center", paddingLeft: 72 }}>
           <div style={{ display: "flex", fontSize: 136, letterSpacing: -7, lineHeight: 0.95 }}>{first}</div>
           <div style={{ display: "flex", fontSize: 136, letterSpacing: -7, lineHeight: 0.95 }}>{last}</div>
