@@ -60,7 +60,7 @@ const projects: Project[] = [
     ],
   },
   {
-    name: "CUNY Perks",
+    name: "Already Yours",
     problem: "Bloomberg Market Concepts asked me for $149. CUNY students can take it free on the Bloomberg terminals at some campuses. The information was buried in pages most students never read.",
     built: "A free, searchable guide to CUNY student perks and discounts, filtered by college.",
     stack: "Next.js, TypeScript, Tailwind CSS, Vitest, Vercel",
@@ -74,8 +74,8 @@ const projects: Project[] = [
     caption: "Updated automatically",
     fallbackCaption: "Dec 2026",
     shots: [
-      { src: `${press}/home-390.png`, fallback: "/shots/cuny-home.webp", alt: "CUNY Perks home page with search and categories", ...web },
-      { src: `${press}/bmcc-list-390.png`, fallback: "/shots/cuny-bmcc.webp", alt: "CUNY Perks list filtered to Borough of Manhattan Community College", ...web },
+      { src: `${press}/home-390.png`, fallback: "/shots/cuny-home.webp", alt: "Already Yours home page with search and categories", ...web },
+      { src: `${press}/bmcc-list-390.png`, fallback: "/shots/cuny-bmcc.webp", alt: "Already Yours list filtered to Borough of Manhattan Community College", ...web },
     ],
     how: [
       {
