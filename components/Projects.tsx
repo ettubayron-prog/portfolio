@@ -5,6 +5,8 @@ import Shots, { type Shot } from "./Shots";
 
 type Project = {
   name: string;
+  // The outcome, in one line. Read before anything else on the card.
+  headline: string;
   problem: string;
   built: string;
   stack: string;
@@ -28,6 +30,7 @@ const press = `${raw}/cuny-perks/main/public/press`;
 const projects: Project[] = [
   {
     name: "Money Coach",
+    headline: "One number: what I can safely spend.",
     problem: "I wanted to see where my money was going.",
     built:
       "A phone-first budgeting app that imports my bank data, sorts my spending with Claude and warns me before a bill is due. I keep adding to it as I find new ways it can save me money.",
@@ -61,6 +64,7 @@ const projects: Project[] = [
   },
   {
     name: "Already Yours",
+    headline: "A $149 finance course, free on some CUNY campuses. This is how students find out.",
     problem: "Bloomberg Market Concepts asked me for $149. CUNY students can take it free on the Bloomberg terminals at some campuses. The information was buried in pages most students never read.",
     built: "A free, searchable guide to CUNY student perks and discounts, filtered by college.",
     stack: "Next.js, TypeScript, Tailwind CSS, Vitest, Vercel",
@@ -97,6 +101,7 @@ export default async function Projects() {
       {projects.map((p, i) => (
         <article key={p.name} className="mt-4 rounded-lg border border-navy/20 bg-white p-4">
           <h3 className="font-serif text-2xl font-semibold text-navy">{p.name}</h3>
+          <p className="mt-1 font-serif text-xl leading-snug text-navy sm:text-2xl">{p.headline}</p>
           <div className="mt-1 flex flex-wrap items-center gap-x-2 text-sm text-navy/80">
             <span aria-hidden className="relative flex h-2.5 w-2.5">
               <span className="absolute inline-flex h-full w-full animate-ping rounded-full bg-green-500 opacity-60 motion-reduce:hidden" />
@@ -116,7 +121,6 @@ export default async function Projects() {
             <div>
               <dt className={label}>What I built</dt>
               <dd>{p.built}</dd>
-              <dd className="mt-1 text-sm text-navy/80">{p.stack}</dd>
             </div>
           </dl>
           <Shots shots={p.shots} caption={p.caption} fallbackCaption={p.fallbackCaption} />
@@ -129,6 +133,7 @@ export default async function Projects() {
           ))}
           <h4 className={`${label} mt-4`}>Result</h4>
           <p>{p.result}</p>
+          <p className="mt-2 text-sm text-navy/80">Built with {p.stack}</p>
           <div className="mt-4 flex flex-wrap gap-6">
             {p.links.map((l) => (
               <a key={l.href} href={l.href} className="group inline-flex min-h-11 items-center gap-1 font-medium text-navy">
