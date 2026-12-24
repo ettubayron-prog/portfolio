@@ -7,6 +7,8 @@ type Project = {
   name: string;
   // The outcome, in one line. Read before anything else on the card.
   headline: string;
+  // The normal price, shown crossed out above the headline.
+  was?: string;
   problem: string;
   built: string;
   stack: string;
@@ -32,7 +34,7 @@ const projects: Project[] = [
   {
     name: "Money Coach",
     headline: "One number: what I can safely spend.",
-    problem: "I wanted to see where my own money goes and catch ways to save, like a student discount on a subscription I already pay for.",
+    problem: "I also wanted to catch ways to save, like a student discount on a subscription I already pay for.",
     built:
       "I wanted to see where my money was going. That was the whole idea. Then more ideas came, and now the app imports my bank data, sorts my spending and warns me before a bill is due.",
     stack: "Next.js, TypeScript, Tailwind CSS, shadcn/ui, Supabase, Claude API, Plaid, Resend, Vitest, GitHub Actions, Vercel",
@@ -65,7 +67,8 @@ const projects: Project[] = [
   },
   {
     name: "Already Yours",
-    headline: "$772 a year.\n$0 with your CUNY\u00a0ID.",
+    was: "$772 a year.",
+    headline: "$0 with your CUNY\u00a0ID.",
     problem: "Bloomberg Market Concepts asked me for $149. City College and Lehman students can take it free on the terminals at their campus. The information was buried in pages most students never read.",
     built: "A free, searchable guide to what a CUNY ID already gets you. Pick your college and see the perks you can use.",
     stack: "Next.js, TypeScript, Tailwind CSS, Vitest, Vercel",
@@ -102,7 +105,15 @@ export default async function Projects() {
           <div className={`scene ${p.scene}`}>
             <div className="wrap text-center">
               <h2 className="text-2xl font-semibold tracking-tight">{p.name}</h2>
-              <p className={`big mx-auto mt-4 whitespace-pre-line ${p.headline.includes("\n") ? "" : "max-w-[17ch]"}`}>{p.headline}</p>
+              <p className={`big mx-auto mt-4 ${p.was ? "" : "max-w-[17ch]"}`}>
+                {p.was && (
+                  <span className="block text-quiet">
+                    <span className="sr-only">Normally </span>
+                    <s className="decoration-[0.06em]">{p.was}</s>{" "}
+                  </span>
+                )}
+                {p.headline}
+              </p>
               <div className="mt-8 flex flex-wrap justify-center gap-3">
                 {p.links.map((l, n) => (
                   <a key={l.href} href={l.href} className={`pill ${n ? "border border-current" : i ? "bg-ink text-white" : "bg-white text-ink"}`}>{l.label}</a>
@@ -116,7 +127,7 @@ export default async function Projects() {
                   <DemoVideo src={p.video} poster={p.poster} title={`${p.name} demo video`} />
                 </div>
               )}
-              <Phone shot={p.shots[1]} className={`side mt-28 ${p.video ? "" : "bg-[#f1f3f6] pt-5 [&_img]:rounded-none"}`} />
+              <Phone shot={p.shots[1]} className={`side mt-28 ${p.video ? "" : "bg-white pt-5 [&_img]:rounded-none"}`} />
             </div>
           </div>
           <div className="wrap py-16 sm:py-24">

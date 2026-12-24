@@ -12,7 +12,7 @@ if (!existsSync("out/index.html")) {
     if (html.includes(bad)) errors.push(`out/index.html contains "${bad}"`);
   }
   if ((html.match(/Active project/g) ?? []).length < 2) errors.push("out/index.html is missing the project update dates");
-  for (const text of ["Ms. Urena", ">$5,000<", ">3.81<"]) {
+  for (const text of ["Ms. Urena", "Scholarship ($5,000)", ">3.81<"]) {
     if (!html.includes(text)) errors.push(`out/index.html is missing "${text}"`);
   }
   if (/\(?\d{3}\)?[-. ]\d{3}[-. ]\d{4}/.test(html)) errors.push("out/index.html looks like it has a phone number");
