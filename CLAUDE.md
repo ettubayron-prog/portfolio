@@ -17,7 +17,7 @@
 - Stats start with the scholarship.
 - The testimonial stays hidden until it is a real quote used with the person's permission.
 - A phone-only email bar appears after the hero buttons scroll away and hides at Contact.
-- Money Coach screenshots and the demo video load from money-coach-app/docs (sample data only), which its Media workflow regenerates. The copies in public/ are fallbacks. CUNY Perks screenshots load from cuny-perks/public/press.
+- Money Coach screenshots and the demo video load from money-coach-app/docs (sample data only), which its Media workflow regenerates. The copies in public/ are fallbacks. Already Yours screenshots load from cuny-perks/public/press.
 - The video is hidden if demoVideo is empty.
 - Each card shows "Active project · updated [date]" from the last commit of its public repo (lib/lastCommit.ts). The date is read at build time, so it moves only on a redeploy.
 - Every project card: Problem, What I built, The hard part (first story open, the rest collapsed), Result. A story that names a test needs that test to exist in the source repo.
