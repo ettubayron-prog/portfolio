@@ -7,16 +7,16 @@ const skills = [
 
 export default function Skills() {
   return (
-    <section id="skills" className="mx-auto max-w-3xl border-t border-navy/10 px-5 py-10 sm:py-14">
-      <h2 className="font-serif text-3xl font-semibold text-navy">Skills</h2>
+    <section id="skills" className="wrap"><div className="shelf">
+      <h2>Skills</h2>
       <dl className="mt-4 flex flex-col gap-3">
         {skills.map((s) => (
           <div key={s.group}>
-            <dt className="font-semibold text-navy">{s.group}</dt>
+            <dt className="font-semibold">{s.group}</dt>
             <dd>{s.items}</dd>
           </div>
         ))}
       </dl>
-    </section>
+    </div></section>
   );
 }

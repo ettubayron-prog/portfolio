@@ -17,12 +17,12 @@ const schools = [
 
 export default function Education() {
   return (
-    <section id="education" className="mx-auto max-w-3xl border-t border-navy/10 px-5 py-10 sm:py-14">
-      <h2 className="font-serif text-3xl font-semibold text-navy">Education</h2>
+    <section id="education" className="wrap"><div className="shelf">
+      <h2>Education</h2>
       <ul className="mt-4 flex flex-col gap-5">
         {schools.map((s) => (
           <li key={s.name}>
-            <p className="font-semibold text-navy">
+            <p className="font-semibold">
               {s.name}
               {s.place && <span className="font-normal">, {s.place}</span>}
             </p>
@@ -30,6 +30,6 @@ export default function Education() {
           </li>
         ))}
       </ul>
-    </section>
+    </div></section>
   );
 }

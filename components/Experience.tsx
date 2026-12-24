@@ -42,15 +42,16 @@ const honors = [
 
 export default function Experience() {
   return (
-    <section id="experience" className="mx-auto max-w-3xl border-t border-navy/10 px-5 py-10 sm:py-14">
-      <h2 className="font-serif text-3xl font-semibold text-navy">Experience</h2>
-      <ul className="mt-4 flex flex-col gap-6">
+    <section id="experience" className="wrap"><div className="shelf">
+      <h2>Experience</h2>
+      <div>
+      <ul className="flex flex-col gap-6">
         {jobs.map((j) => (
           <li key={j.role}>
-            <p className="font-semibold text-navy">
+            <p className="font-semibold">
               {j.org}, <span className="font-normal">{j.place}</span>
             </p>
-            <p className="text-sm text-navy/80">
+            <p className="text-sm text-black/65">
               <i>{j.role}</i> · {j.dates}
             </p>
             <ul className="mt-1 list-disc pl-5">
@@ -61,12 +62,13 @@ export default function Experience() {
           </li>
         ))}
       </ul>
-      <h3 className="mt-8 font-serif text-xl font-semibold text-navy">Honors</h3>
+      <h3 className="mt-8 text-xl font-semibold">Honors</h3>
       <ul className="mt-2 list-disc pl-5">
         {honors.map((h) => (
           <li key={h}>{h}</li>
         ))}
       </ul>
-    </section>
+      </div>
+    </div></section>
   );
 }

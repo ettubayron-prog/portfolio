@@ -1,5 +1,6 @@
 import Hero from "@/components/Hero";
 import Education from "@/components/Education";
+import Proof from "@/components/Proof";
 import Projects from "@/components/Projects";
 import Skills from "@/components/Skills";
 import Experience from "@/components/Experience";
@@ -12,6 +13,7 @@ export default function Page() {
   return (
     <main>
       <Hero />
+      <Proof />
       <Projects />
       <Experience />
       <Testimonial />

@@ -30,12 +30,12 @@ export default function StickyEmail() {
   return (
     <div
       aria-hidden={!show}
-      className={`fixed inset-x-0 bottom-0 z-10 border-t border-navy/10 bg-paper/95 px-5 py-3 backdrop-blur transition-transform duration-300 motion-reduce:transition-none sm:hidden ${show ? "translate-y-0" : "translate-y-full"}`}
+      className={`fixed inset-x-0 bottom-0 z-10 bg-white/90 px-5 py-3 backdrop-blur transition-transform duration-300 motion-reduce:transition-none sm:hidden ${show ? "translate-y-0" : "translate-y-full"}`}
     >
       <a
         href={`mailto:${site.email}`}
         tabIndex={show ? 0 : -1}
-        className="flex min-h-11 w-full items-center justify-center rounded-md bg-navy font-medium text-white"
+        className="flex min-h-11 w-full items-center justify-center rounded-full bg-navy font-medium text-white"
       >
         Email me about an internship
       </a>

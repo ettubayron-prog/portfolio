@@ -2,15 +2,16 @@ const appName = "Duolingo";
 
 export const site = {
   name: "Bayron Cruz",
-  tagline: "CIS student at BMCC (CUNY). I build apps that help students keep more of their money.",
-  seeking: "Looking for summer 2027 internships in finance and tech.",
+  // The hero line.
+  pitch: "I build apps that help students keep more of their money.",
+  seeking: "CIS student at BMCC (CUNY). Looking for summer 2027 internships in finance and tech.",
   email: "et.tu.bayron@gmail.com",
   github: "https://github.com/ettubayron-prog",
   repoUrl: "https://github.com/ettubayron-prog/money-coach-app",
   linkedin: "https://www.linkedin.com/in/bayron-cruz-620a2a427/",
   resume: "/Bayron_Cruz_Resume.pdf",
   photo: "/photo.jpg",
-  face: "/photo-face.webp",
+  portrait: "/portrait.webp",
   appName,
   perksUrl: "https://alreadyyours.vercel.app",
   perksRepo: "https://github.com/ettubayron-prog/cuny-perks",
@@ -21,9 +22,9 @@ export const site = {
   demoPosterFallback: "/shots/home.webp",
   // Order matters: the first number sets the frame for the rest.
   stats: [
-    { value: "$5,000", label: "Ryan T. Herich scholarship (Bold.org)" },
-    { value: "3.81", label: "GPA, BMCC" },
-    { value: "2", label: "apps live", href: "#projects" },
+    { value: "$5,000", label: "scholarship." },
+    { value: "3.81", label: "GPA at BMCC." },
+    { value: "2", label: "apps live." },
   ],
   // Last line before the contact button. People remember how a page ends.
   closing: "If you need someone who checks the numbers twice, email me.",
