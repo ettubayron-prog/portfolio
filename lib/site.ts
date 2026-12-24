@@ -1,7 +1,7 @@
 export const site = {
   name: "Bayron Cruz",
   // The hero line.
-  pitch: "I'm the one who read the fine print.",
+  pitch: "The best card in the room.",
   seeking: "CIS student at BMCC (CUNY). My summer 2027 is open. I'm looking for an internship.",
   email: "et.tu.bayron@gmail.com",
   github: "https://github.com/ettubayron-prog",
@@ -21,7 +21,7 @@ export const site = {
   stats: [
     { value: "$5,000", label: "scholarship." },
     { value: "3.81", label: "GPA at BMCC." },
-    { value: "2", label: "apps live." },
+    { value: "2", label: "apps built." },
   ],
   // Last line before the contact button. People remember how a page ends.
   closing: "You read all the way down here. We should talk.",

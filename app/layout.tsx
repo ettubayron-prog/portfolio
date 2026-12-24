@@ -20,7 +20,7 @@ export const metadata: Metadata = {
     description: `${site.pitch} ${site.seeking}`,
     type: "website",
     url: "/",
-    images: [{ url: "/og.png", width: 1200, height: 630, alt: "Bayron Cruz, CIS student at BMCC (CUNY). Building tools for money and school. Open to summer 2027 internships in finance and tech." }],
+    images: [{ url: "/og.png", width: 1200, height: 630, alt: `${site.name}. ${site.pitch} Open to summer 2027 internships.` }],
   },
   twitter: { card: "summary_large_image" },
 };

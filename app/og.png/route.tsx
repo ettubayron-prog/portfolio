@@ -1,3 +1,5 @@
+import { readFile } from "node:fs/promises";
+import { join } from "node:path";
 import { ImageResponse } from "next/og";
 import { site } from "@/lib/site";
 
@@ -5,28 +7,20 @@ import { site } from "@/lib/site";
 // extension, so it is served as an image.
 export const dynamic = "force-static";
 
-export function GET() {
+export async function GET() {
+  // A PNG copy of public/portrait.webp: this renderer does not read WebP.
+  const portrait = await readFile(join(process.cwd(), "app/og.png/portrait.png"), "base64");
+  const [first, last] = site.name.split(" ");
   return new ImageResponse(
     (
-      <div
-        style={{
-          width: "100%",
-          height: "100%",
-          display: "flex",
-          flexDirection: "column",
-          justifyContent: "center",
-          padding: 90,
-          background: "#FAF8F3",
-          color: "#0B3A6E",
-        }}
-      >
-        <div style={{ fontSize: 104 }}>{site.name}</div>
-        <div style={{ fontSize: 46, marginTop: 24 }}>CIS student at BMCC (CUNY)</div>
-        <div style={{ fontSize: 44, marginTop: 40, paddingTop: 32, borderTop: "4px solid #0B3A6E" }}>
-          Building tools for money and school
-        </div>
-        <div style={{ fontSize: 38, marginTop: 32, color: "#FAF8F3", background: "#0B3A6E", padding: "14px 26px", borderRadius: 10, alignSelf: "flex-start" }}>
-          Open to summer 2027 internships
+      <div style={{ width: "100%", height: "100%", display: "flex", position: "relative", background: "#000", color: "#fff" }}>
+        <div style={{ position: "absolute", right: -60, top: -65, width: 820, height: 760, display: "flex", background: "radial-gradient(circle at 50% 50%, #8b8f97 0%, #3a3c41 32%, #000 62%)" }} />
+        <img alt="" src={`data:image/png;base64,${portrait}`} width={508} height={630} style={{ position: "absolute", right: 90, bottom: 0 }} />
+        <div style={{ display: "flex", flexDirection: "column", justifyContent: "center", paddingLeft: 72 }}>
+          <div style={{ display: "flex", fontSize: 136, letterSpacing: -7, lineHeight: 0.95 }}>{first}</div>
+          <div style={{ display: "flex", fontSize: 136, letterSpacing: -7, lineHeight: 0.95 }}>{last}</div>
+          <div style={{ display: "flex", fontSize: 38, marginTop: 40 }}>{site.pitch}</div>
+          <div style={{ display: "flex", fontSize: 28, marginTop: 14, color: "#b9bdc4" }}>Open to summer 2027 internships</div>
         </div>
       </div>
     ),
