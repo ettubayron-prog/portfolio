@@ -13,14 +13,15 @@
 
 ## Code and checks
 - Copy lives in lib/site.ts and in the section components. Project cards are data in components/Projects.tsx.
-- The hero shows a cropped face photo (public/photo-face.webp) next to the name.
-- Stats start with the scholarship.
+- The look is black, white and gray with one typeface (Geist). Color comes only from the app screens.
+- The hero portrait face is never edited.
+- The scholarship is in Honors only. Stats are "2 apps built." then "3.81 GPA at BMCC."
 - The testimonial stays hidden until it is a real quote used with the person's permission.
 - A phone-only email bar appears after the hero buttons scroll away and hides at Contact.
-- Money Coach screenshots and the demo video load from money-coach-app/docs (sample data only), which its Media workflow regenerates. The copies in public/ are fallbacks. Already Yours screenshots load from cuny-perks/public/press.
+- Money Coach screenshots load from money-coach-app/docs (sample data only), which its Media workflow regenerates. The copies in public/shots are fallbacks. The demo video loads from public/money-coach-demo.mp4, made by scripts/media.mts in money-coach-app. Already Yours screenshots load from cuny-perks/public/press.
 - The video is hidden if demoVideo is empty.
 - Each card shows "Active project · updated [date]" from the last commit of its public repo (lib/lastCommit.ts). The date is read at build time, so it moves only on a redeploy.
-- Every project card: Problem, What I built, The hard part (first story open, the rest collapsed), Result. A story that names a test needs that test to exist in the source repo.
+- Every project card: Problem, What I built, The hard part, Result. Project stories may start closed. A story that names a test needs that test to exist in the source repo.
 - Link preview image is app/og.png/route.tsx, not opengraph-image: a static export writes that one without an extension.
 - `npm run check` builds and fails on placeholders, missing files or phone-like numbers.
 - Headless Chrome cannot go narrower than about 500px. Check phone widths in an emulated viewport.
