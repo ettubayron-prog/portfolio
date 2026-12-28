@@ -69,7 +69,7 @@ const projects: Project[] = [
   },
   {
     name: "Already Yours",
-    was: "$772 a year.",
+    was: "$672 a year.",
     headline: "$0 with your CUNY\u00a0ID.",
     problem: "Bloomberg Market Concepts asked me for $149. City College and Lehman students can take it free on the terminals at their campus. The information was buried in pages most students never read.",
     built: "A free, searchable guide to what a CUNY ID already gets you. Pick your college and see the perks you can use.",
