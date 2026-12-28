@@ -11,6 +11,7 @@ type Project = {
   was?: string;
   problem: string;
   built: string;
+  tools: string;
   stack: string;
   result: string;
   repo: string;
@@ -28,7 +29,7 @@ const phone = { width: 780, height: 1688 };
 const web = { width: 390, height: 844 };
 const raw = "https://raw.githubusercontent.com/ettubayron-prog";
 const coach = `${raw}/money-coach-app/main/docs/screenshots`;
-const press = `${raw}/cuny-perks/main/public/press`;
+const press = `${raw}/already-yours/main/public/press`;
 
 const projects: Project[] = [
   {
@@ -37,6 +38,7 @@ const projects: Project[] = [
     problem: "I also wanted to catch ways to save, like a student discount on a subscription I already pay for.",
     built:
       "I wanted to see where my money was going. That was the whole idea. Then more ideas came, and now the app imports my bank data, sorts my spending and warns me before a bill is due.",
+    tools: "Next.js, TypeScript, Supabase, Plaid, Claude API",
     stack: "Next.js, TypeScript, Tailwind CSS, shadcn/ui, Supabase, Claude API, Plaid, Resend, Vitest, GitHub Actions, Vercel",
     result: "I use it for my own money. The public copy runs lint, typecheck, build and tests on every push.",
     repo: site.repoUrl,
@@ -71,6 +73,7 @@ const projects: Project[] = [
     headline: "$0 with your CUNY\u00a0ID.",
     problem: "Bloomberg Market Concepts asked me for $149. City College and Lehman students can take it free on the terminals at their campus. The information was buried in pages most students never read.",
     built: "A free, searchable guide to what a CUNY ID already gets you. Pick your college and see the perks you can use.",
+    tools: "Next.js, TypeScript, Tailwind CSS, Vitest",
     stack: "Next.js, TypeScript, Tailwind CSS, Vitest, Vercel",
     // TODO: add visitor numbers from Vercel Analytics once there is data. Show nothing until then.
     result: "Live. Each perk links to its official source and shows when I last checked it.",
@@ -132,6 +135,7 @@ export default async function Projects() {
           </div>
           <div className="wrap py-16 sm:py-24">
             <p className="mx-auto max-w-[52ch] text-center text-xl leading-relaxed text-pretty">{p.built}</p>
+            <p className="mt-4 text-center text-sm text-balance text-black/65">{p.tools}</p>
             <details className="story mt-8">
               <summary className="pill mx-auto w-fit cursor-pointer border border-current">
                 The story behind it<span className="sr-only">: {p.name}</span>

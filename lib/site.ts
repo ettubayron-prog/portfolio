@@ -11,7 +11,7 @@ export const site = {
   photo: "/photo.jpg",
   portrait: "/portrait.webp",
   perksUrl: "https://alreadyyours.vercel.app",
-  perksRepo: "https://github.com/ettubayron-prog/cuny-perks",
+  perksRepo: "https://github.com/ettubayron-prog/already-yours",
   // MP4 path (put the file in public/) or Loom share link. Empty hides the video.
   // Made by scripts/media.mts in money-coach-app (sample data). The poster is its first frame.
   demoVideo: "/money-coach-demo.mp4",

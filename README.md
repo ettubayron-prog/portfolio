@@ -15,4 +15,4 @@ npm install
 npm run dev
 ```
 
-The project screenshots update themselves from the [money-coach-app](https://github.com/ettubayron-prog/money-coach-app) and [cuny-perks](https://github.com/ettubayron-prog/cuny-perks) repos.
+The project screenshots update themselves from the [money-coach-app](https://github.com/ettubayron-prog/money-coach-app) and [already-yours](https://github.com/ettubayron-prog/already-yours) repos.

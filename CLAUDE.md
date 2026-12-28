@@ -18,7 +18,7 @@
 - The scholarship is in Honors only. Stats are "2 apps built." then "3.81 GPA at BMCC."
 - The testimonial stays hidden until it is a real quote used with the person's permission.
 - A phone-only email bar appears after the hero buttons scroll away and hides at Contact.
-- Money Coach screenshots load from money-coach-app/docs (sample data only), which its Media workflow regenerates. The copies in public/shots are fallbacks. The demo video loads from public/money-coach-demo.mp4, made by scripts/media.mts in money-coach-app. Already Yours screenshots load from cuny-perks/public/press.
+- Money Coach screenshots load from money-coach-app/docs (sample data only), which its Media workflow regenerates. The copies in public/shots are fallbacks. The demo video loads from public/money-coach-demo.mp4, made by scripts/media.mts in money-coach-app. Already Yours screenshots load from already-yours/public/press.
 - The video is hidden if demoVideo is empty.
 - Each card shows "Active project · updated [date]" from the last commit of its public repo (lib/lastCommit.ts). The date is read at build time, so it moves only on a redeploy.
 - Every project card: Problem, What I built, The hard part, Result. Project stories may start closed. A story that names a test needs that test to exist in the source repo.
