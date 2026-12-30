@@ -11,11 +11,15 @@ if (!existsSync("out/index.html")) {
   for (const bad of ["LINKEDIN_URL", "{{", "Coming soon"]) {
     if (html.includes(bad)) errors.push(`out/index.html contains "${bad}"`);
   }
-  if ((html.match(/Active project/g) ?? []).length < 2) errors.push("out/index.html is missing the project update dates");
   for (const text of ["Ms. Urena", "Scholarship ($5,000)", ">3.81<"]) {
     if (!html.includes(text)) errors.push(`out/index.html is missing "${text}"`);
   }
   if (/\(?\d{3}\)?[-. ]\d{3}[-. ]\d{4}/.test(html)) errors.push("out/index.html looks like it has a phone number");
+}for (const slug of ["money-coach", "already-yours"]) {
+  const file = `out/work/${slug}.html`;
+  if (!existsSync(file)) errors.push(`missing ${file}`);
+  else if (!readFileSync(file, "utf8").includes("Active project")) errors.push(`${file} is missing the project update date`);
+  if (!existsSync(`out/work/${slug}/og.png`)) errors.push(`missing share image for ${slug}`);
 }
 if (errors.length) {
   console.error("CHECK FAILED:\n- " + errors.join("\n- "));

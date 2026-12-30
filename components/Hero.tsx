@@ -16,10 +16,11 @@ export default function Hero() {
             <p className="max-w-[18ch] text-3xl leading-[1.05] font-semibold tracking-tight text-balance sm:text-5xl">{site.pitch}</p>
             <p className="mt-2 text-white/80">{site.seeking}</p>
           </div>
-          <div id="hero-actions" className="flex flex-wrap gap-3">
+          <div id="hero-actions" className="grid grid-cols-2 gap-3 sm:flex">
             <a href={`mailto:${site.email}`} className="pill bg-white text-studio">Email me</a>
             <a href={site.resume} className="pill border border-white/60">Resume</a>
             <a href={site.github} className="pill border border-white/60">GitHub</a>
+            <a href={site.linkedin} className="pill border border-white/60">LinkedIn</a>
           </div>
         </div>
       </div>

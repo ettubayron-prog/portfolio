@@ -12,7 +12,7 @@
 - After editing Education, Experience or Honors, tell the owner what the resume still says differently.
 
 ## Code and checks
-- Copy lives in lib/site.ts and in the section components. Project cards are data in components/Projects.tsx.
+- Copy lives in lib/site.ts and in the section components. Project data is in lib/projects.ts.
 - The look is black, white and gray with one typeface (Geist). Color comes only from the app screens.
 - The hero portrait face is never edited.
 - The scholarship is in Honors only. Stats are "2 apps built." then "3.81 GPA at BMCC."
@@ -20,8 +20,8 @@
 - A phone-only email bar appears after the hero buttons scroll away and hides at Contact.
 - Money Coach screenshots load from money-coach-app/docs (sample data only), which its Media workflow regenerates. The copies in public/shots are fallbacks. The demo video loads from public/money-coach-demo.mp4, made by scripts/media.mts in money-coach-app. Already Yours screenshots load from already-yours/public/press.
 - The video is hidden if demoVideo is empty.
-- Each card shows "Active project · updated [date]" from the last commit of its public repo (lib/lastCommit.ts). The date is read at build time, so it moves only on a redeploy.
-- Every project card: Problem, What I built, The hard part, Result. Project stories may start closed. A story that names a test needs that test to exist in the source repo.
+- Each project page shows "Active project, updated [date]" from the last commit of its public repo (lib/lastCommit.ts). The date is read at build time, so it moves only on a redeploy.
+- Every project page (/work/[slug]): problem, hardest decision, what went wrong, how I worked with Claude Code. Reasons come from the owner, never invented. A story that names a test needs that test to exist in the source repo.
 - Link preview image is app/og.png/route.tsx, not opengraph-image: a static export writes that one without an extension.
 - `npm run check` builds and fails on placeholders, missing files or phone-like numbers.
 - Headless Chrome cannot go narrower than about 500px. Check phone widths in an emulated viewport.
