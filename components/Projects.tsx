@@ -42,7 +42,10 @@ const projects: Project[] = [
     stack: "Next.js, TypeScript, Tailwind CSS, shadcn/ui, Supabase, Claude API, Plaid, Resend, Vitest, GitHub Actions, Vercel",
     result: "I use it for my own money. The public copy runs lint, typecheck, build and tests on every push.",
     repo: site.repoUrl,
-    links: [{ label: "View repo", href: site.repoUrl }],
+    links: [
+      { label: "Try the demo", href: site.coachDemoUrl },
+      { label: "View repo", href: site.repoUrl },
+    ],
     video: site.demoVideo,
     poster: site.demoPoster,
     scene: "bg-black text-white [--cast:#1a5a40]",

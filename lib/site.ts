@@ -6,6 +6,7 @@ export const site = {
   email: "et.tu.bayron@gmail.com",
   github: "https://github.com/ettubayron-prog",
   repoUrl: "https://github.com/ettubayron-prog/money-coach-app",
+  coachDemoUrl: "https://money-coach-demo.vercel.app",
   linkedin: "https://www.linkedin.com/in/bayron-cruz-620a2a427/",
   resume: "/Bayron_Cruz_Resume.pdf",
   photo: "/photo.jpg",
