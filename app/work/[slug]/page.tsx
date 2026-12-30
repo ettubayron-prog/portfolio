@@ -49,7 +49,7 @@ export default async function Work({ params }: PageProps<"/work/[slug]">) {
         <section key={s.heading} className="mt-12 border-t border-black/15 pt-8">
           <h2 className={h2}>{s.heading}</h2>
           {"title" in s && <h3 className="mt-3 text-lg font-medium">{s.title}</h3>}
-          <p className="mt-3 text-lg">{s.body}</p>
+          <p className="mt-3 text-lg whitespace-pre-line">{s.body}</p>
         </section>
       ))}
       {p.more && (

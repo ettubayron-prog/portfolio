@@ -65,7 +65,7 @@ export const projects: Project[] = [
     ],
     decision: {
       title: "A demo with nothing real behind it",
-      body: "I wanted anyone to try the app without an account. The demo is the real app, built with every outside service swapped for a stand-in, so it has no database and no keys. The build fails if a key is present. What I gave up: fixed rules sort the spending instead of Claude, bank sync, email and PDF import are off, and a visitor's changes are kept in a small cookie and dropped by the next day. A second version that ran only in the browser would have meant building every screen twice.",
+      body: "I wanted anyone to try the app without an account. The demo is the real app, built with every outside service swapped for a stand-in, so it has no database and no keys. The build fails if a key is present.\n\nWhat I gave up: fixed rules sort the spending instead of Claude, bank sync, email and PDF import are off, and a visitor's changes are kept in a small cookie and dropped by the next day. A second version that ran only in the browser would have meant building every screen twice.",
     },
     wrong: {
       title: "The paycheck that counted twice",
@@ -108,7 +108,7 @@ export const projects: Project[] = [
     ],
     decision: {
       title: "What it takes to keep a perk",
-      body: "Pages said what you could get, but not what you must do to keep it. I noticed it on the ASAP OMNY card. The guide now lists what you have to do to keep it, next to what you get and how to claim it. What I gave up: one of my first rules. When I started planning the site, I wanted to fight huge paragraphs with the information buried in thousands of boring sentences. Explaining things meant breaking that rule.",
+      body: "Pages said what you could get, but not what you must do to keep it. I noticed it on the ASAP OMNY card. The guide now lists what you have to do to keep it, next to what you get and how to claim it.\n\nWhat I gave up: one of my first rules. When I started planning the site, I wanted to fight huge paragraphs with the information buried in thousands of boring sentences. Explaining things meant breaking that rule.",
     },
     wrong: {
       title: "The filter that hid free food",
