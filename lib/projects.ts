@@ -25,6 +25,7 @@ export type Project = {
   poster?: string;
   decision: Story;
   wrong: Story;
+  next: string;
   more?: Story[];
 };
 
@@ -70,6 +71,7 @@ export const projects: Project[] = [
       title: "The paycheck that counted twice",
       body: "I logged a paycheck by hand with an estimated take-home, then imported my bank statement. The real deposit showed up as a second paycheck, because the two amounts were not equal. Now a payroll deposit within 3 days of a logged paycheck counts as the same money, and the real amount replaces my estimate.",
     },
+    next: "I want to make it more efficient, easier on the eye and easier to understand.",
     more: [
       {
         title: "Screenshots that update themselves",
@@ -106,12 +108,13 @@ export const projects: Project[] = [
     ],
     decision: {
       title: "What it takes to keep a perk",
-      body: "Pages said what you could get, but not what you must do to keep it. I noticed it on the ASAP OMNY card. The guide now lists what you have to do to keep it, next to what you get and how to claim it.",
+      body: "Pages said what you could get, but not what you must do to keep it. I noticed it on the ASAP OMNY card. The guide now lists what you have to do to keep it, next to what you get and how to claim it. What I gave up: one of my first rules. When I started planning the site, I wanted to fight huge paragraphs with the information buried in thousands of boring sentences. Explaining things meant breaking that rule.",
     },
     wrong: {
       title: "The filter that hid free food",
       body: "When I picked BMCC in the college filter, much of the list disappeared. It was hiding food pantries at other campuses that any CUNY student can use. I changed the filter so it hides only perks limited to a different college, and I added a test that fails if those pantries disappear again.",
     },
+    next: "I want to make it more efficient, easier on the eye and easier to understand.",
   },
 ];
 

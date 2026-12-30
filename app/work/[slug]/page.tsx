@@ -31,7 +31,8 @@ export default async function Work({ params }: PageProps<"/work/[slug]">) {
     { heading: "The problem", body: p.problem },
     { heading: "The hardest decision", ...p.decision },
     { heading: "What went wrong, and how I found it", ...p.wrong },
-    { heading: "How I worked with Claude Code", body: "I build with Claude Code. I decide what to build, review the changes and test every screen." },
+    { heading: "What I would do next", body: p.next },
+    { heading: "How I worked with Claude Code", body: "I build with Claude Code. I decide what to build, review the changes and test every screen. It makes mistakes, and I correct it all the time, most often on how things look. I have a set idea of how each screen should go, and it usually doesn't come out that way at first." },
   ];
   return (
     <main className="mx-auto w-full max-w-2xl px-5 py-10 sm:py-16">

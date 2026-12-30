@@ -21,7 +21,7 @@
 - Money Coach screenshots load from money-coach-app/docs (sample data only), which its Media workflow regenerates. The copies in public/shots are fallbacks. The demo video loads from public/money-coach-demo.mp4, made by scripts/media.mts in money-coach-app. Already Yours screenshots load from already-yours/public/press.
 - The video is hidden if demoVideo is empty.
 - Each project page shows "Active project, updated [date]" from the last commit of its public repo (lib/lastCommit.ts). The date is read at build time, so it moves only on a redeploy.
-- Every project page (/work/[slug]): problem, hardest decision, what went wrong, how I worked with Claude Code. Reasons come from the owner, never invented. A story that names a test needs that test to exist in the source repo.
+- Every project page (/work/[slug]): problem, hardest decision, what went wrong, what I would do next, how I worked with Claude Code. Reasons come from the owner, never invented. A story that names a test needs that test to exist in the source repo.
 - Link preview image is app/og.png/route.tsx, not opengraph-image: a static export writes that one without an extension.
 - `npm run check` builds and fails on placeholders, missing files or phone-like numbers.
 - Headless Chrome cannot go narrower than about 500px. Check phone widths in an emulated viewport.
